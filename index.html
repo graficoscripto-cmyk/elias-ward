@@ -8,7 +8,7 @@
 <title>Elias Ward · The Ward Family Library</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
 <style>
 :root{
   --bg-deep:#050F0A;
@@ -50,28 +50,41 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(247,243,234,.45),transparent);animation:shine 4.8s ease-in-out infinite}
 @keyframes shine{0%,62%{left:-60%}100%{left:130%}}
 
-/* HERO — Chen Wei linear-gradient (180deg, #020705 0%, #07180F 46%, #12382A 74%, #7A5A2B 100%) + radial glows */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#020705 0%,#07180F 46%,#12382A 74%,#7A5A2B 100%);color:var(--cream);padding-bottom:44px}
 .hero::before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(560px 560px at 8% 4%,rgba(10,61,34,.55) 0%,rgba(6,31,20,.25) 45%,transparent 75%),radial-gradient(520px 520px at 50% 24%,rgba(255,182,57,.10) 0%,rgba(255,182,57,0) 65%),linear-gradient(180deg,transparent 72%,rgba(5,15,10,.92) 100%);pointer-events:none;animation:breathe 7s ease-in-out infinite alternate}
 .hero::after{content:"";position:absolute;z-index:-2;top:-60px;left:-40px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(10,61,34,.35),transparent 70%);filter:blur(60px);pointer-events:none;animation:sway 9s ease-in-out infinite alternate}
 @keyframes breathe{from{opacity:.85}to{opacity:1}}
 @keyframes sway{from{transform:translate3d(0,0,0)}to{transform:translate3d(28px,24px,0)}}
 #fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:60px;padding:10px 16px;background:rgba(5,15,10,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
-.brand{font:600 23px/1.1 var(--name);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;color:var(--cream)}
-.top .btn{width:auto;flex:none;min-height:40px;padding:0 14px;font-size:10.5px;letter-spacing:.12em;border-radius:5px;background:var(--gold);color:var(--bg-deep);box-shadow:none}
-.ticker{overflow:hidden;white-space:nowrap;background:transparent;border-top:0;border-bottom:0;color:var(--gold-light);font:600 10px/1 var(--body);letter-spacing:.22em}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:46px;padding:7px 16px;background:rgba(5,15,10,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
+.brand{font:500 15.5px/1.1 var(--name);letter-spacing:.24em;text-transform:uppercase;white-space:nowrap;color:var(--gold-light)}
+.top .btn{width:auto;flex:none;min-height:32px;padding:0 13px;font-size:9.5px;letter-spacing:.14em;border-radius:4px;background:var(--cta-grad);color:var(--cta-ink);box-shadow:none}
+.ticker{overflow:hidden;white-space:nowrap;background:rgba(8,30,19,.52);border-top:1px solid rgba(255,182,57,.12);border-bottom:1px solid rgba(255,182,57,.48);color:var(--gold-light);font:600 9.5px/1 var(--body);letter-spacing:.2em}
 .ticker>div{display:flex;width:max-content;animation:tick 60s linear infinite}
-.ticker span{display:flex;padding:14px 0}
+.ticker span{display:flex;padding:11px 0}
 .ticker b{font-weight:600}
 .ticker i{font-style:normal;font-size:8px;color:var(--gold);padding:0 22px}
 @keyframes tick{to{transform:translateX(-50%)}}
-.who{text-align:center;text-shadow:0 1px 8px var(--bg-deep);text-transform:uppercase;font:700 11px/1.7 var(--body);letter-spacing:.2em;color:var(--gold-light);max-width:740px;margin:0 auto;padding:26px 14px 0}
-h1{text-align:center;font-weight:700;font-size:26px;line-height:1.22;max-width:760px;margin:14px auto 0;padding:0 14px;color:var(--cream)}
-h1 span{display:block}
-.after{text-align:center;font:500 14.5px/1.55 var(--body);color:var(--gold-pale);max-width:680px;margin:14px auto 0;padding:0 14px}
-.meta{text-align:center;font:400 11px/1.6 var(--body);color:var(--soft);max-width:680px;margin:0 auto;padding:12px 14px 0;letter-spacing:.02em}
-.photo{width:min(100% - 28px,420px);aspect-ratio:1/1;margin:18px auto 0;position:relative;border-radius:18px;border:1px solid var(--border-gold);background:linear-gradient(160deg,rgba(255,182,57,.10) 0%,rgba(15,30,25,.75) 45%,rgba(5,15,10,.92) 100%);box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 40px rgba(255,182,57,.10);display:grid;place-items:center;text-align:center;color:var(--gold-light);overflow:hidden}
+.who{text-align:center;text-shadow:0 1px 8px var(--bg-deep);text-transform:uppercase;font:700 10.5px/1.65 var(--body);letter-spacing:.19em;color:var(--gold-light);max-width:348px;margin:0 auto;padding:38px 14px 0}
+.hero h1{font-family:var(--name);text-align:center;font-weight:600;font-size:27px;line-height:1.22;letter-spacing:.01em;max-width:360px;margin:22px auto 0;padding:0 16px;color:var(--cream)}
+.hero h1 span{display:block;text-wrap:balance}
+.hero h1 .hl{color:var(--gold);font-style:italic;font-weight:600;margin-bottom:6px}
+.after{text-align:center;font:500 15.5px/1.58 var(--body);color:var(--gold-pale);max-width:348px;margin:24px auto 0;padding:12px 18px;border-radius:12px;background:rgba(5,15,10,.42);border:1px solid rgba(255,182,57,.2);text-wrap:balance}
+.proof{display:flex;align-items:center;justify-content:center;gap:12px;width:min(calc(100% - 28px),356px);margin:20px auto 0;padding:11px 16px 11px 13px;border:1px solid rgba(255,182,57,.42);border-radius:999px;background:rgba(5,15,10,.62);box-shadow:0 10px 26px rgba(0,0,0,.32),0 0 24px rgba(255,182,57,.07)}
+.faces{display:flex;align-items:center;flex:none}
+.faces span{width:30px;height:30px;border-radius:50%;border:2px solid #07180F;box-shadow:0 0 0 1px rgba(255,182,57,.32);display:grid;place-items:center;color:rgba(247,243,234,.88);margin-left:-9px;overflow:hidden}
+.faces span:first-child{margin-left:0}
+.faces span:nth-child(1){background:linear-gradient(145deg,#254D3A,#0E2419)}
+.faces span:nth-child(2){background:linear-gradient(145deg,#4B3B22,#21190D)}
+.faces span:nth-child(3){background:linear-gradient(145deg,#1E433B,#0C1F1B)}
+.faces span:nth-child(4){background:linear-gradient(145deg,#564225,#261C0E)}
+.faces span:nth-child(5){background:linear-gradient(145deg,#2B533F,#10261B)}
+.faces svg{width:17px;height:17px;display:block}
+.proof-txt{text-align:left;min-width:0}
+.proof .stars{font-size:12px;line-height:1.15;letter-spacing:2.5px;color:var(--gold)}
+.proof .count{font:400 11.5px/1.38 var(--body);color:var(--sec-text);margin-top:3px}
+.proof .count b{font-weight:600;color:var(--gold-pale)}
+.photo{width:min(100% - 28px,420px);aspect-ratio:1/1;margin:22px auto 0;position:relative;border-radius:18px;border:1px solid var(--border-gold);background:linear-gradient(160deg,rgba(255,182,57,.10) 0%,rgba(15,30,25,.75) 45%,rgba(5,15,10,.92) 100%);box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 40px rgba(255,182,57,.10);display:grid;place-items:center;text-align:center;color:var(--gold-light);overflow:hidden}
 .photo::before{content:"";position:absolute;inset:12px;border:1px solid rgba(255,182,57,.3);border-radius:10px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
 .photo b{display:block;font:500 64px/1 var(--name);letter-spacing:.08em;color:var(--gold-light)}
@@ -191,14 +204,16 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
 #bumps input{width:18px;height:18px;accent-color:var(--gold);flex:none}
 .total{margin:14px 0;font:700 18px/1.4 var(--head);color:var(--gold)}
 
-@media (max-width:359px){.ticker{font-size:9px}.brand{font-size:17px;letter-spacing:.14em}.top{padding-inline:12px}.top .btn{font-size:9px;padding:0 9px}h1{font-size:23px}.who{font-size:10px;letter-spacing:.15em;padding-inline:12px}.after{font-size:13.5px;padding-inline:12px}.meta{font-size:10px}.stats b{font-size:15px}.book.s{padding-inline:5px 1px}.book.s strong{font-size:8.5px}.plan{padding-inline:16px}}
+@media (max-width:359px){.ticker{font-size:8.5px}.brand{font-size:13.5px;letter-spacing:.18em}.top{padding-inline:12px}.top .btn{font-size:8.5px;padding:0 10px;min-height:28px}.hero h1{font-size:23px;padding-inline:12px}.who{font-size:9.5px;letter-spacing:.15em;padding:30px 12px 0}.after{font-size:14px;padding:10px 14px;max-width:calc(100% - 24px)}.proof{gap:9px;padding:9px 12px 9px 10px;width:calc(100% - 20px)}.faces span{width:25px;height:25px;margin-left:-7px}.faces svg{width:14px;height:14px}.proof .stars{font-size:10.5px;letter-spacing:1.5px}.proof .count{font-size:10px}.stats b{font-size:15px}.book.s{padding-inline:5px 1px}.book.s strong{font-size:8.5px}.plan{padding-inline:16px}}
 @media (min-width:820px){
  body{font-size:16px}
- .ticker{font-size:11px}.top{padding-inline:max(24px,calc(50% - 510px))}.brand{font-size:28px}
- .who{font-size:12.5px;max-width:700px;padding-top:24px}
- h1{font-size:42px;margin-top:20px}
- .after{font-size:18px;max-width:700px}.meta{font-size:13px}
- .photo{width:460px}
+ .ticker{font-size:10.5px}.top{min-height:54px;padding-inline:max(24px,calc(50% - 510px))}.brand{font-size:19px}.top .btn{min-height:36px;padding:0 16px;font-size:10.5px}
+ .who{font-size:12px;max-width:680px;padding-top:46px}
+ .hero h1{font-size:46px;max-width:780px;margin-top:26px}
+ .after{font-size:18px;max-width:620px;padding:14px 24px;margin-top:26px}
+ .proof{width:max-content;max-width:460px;padding:12px 22px 12px 16px;gap:14px;margin-top:24px}
+ .proof .count{font-size:12.5px}
+ .photo{width:460px;margin-top:26px}
  h2{font-size:36px}
  .results{grid-template-columns:1fr 1fr}.results-wrap{max-width:900px}
  .pain{grid-template-columns:repeat(3,1fr)}.pain-wrap{max-width:900px}
@@ -216,9 +231,21 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
   <div class="top"><span class="brand" translate="no">Elias Ward</span><a class="btn" href="#plans">Begin Here</a></div>
   <div class="ticker"><div><span><b>READ IN ONE EVENING</b><i>◆</i><b>START TONIGHT</b><i>◆</i><b>INSTANT DOWNLOAD</b><i>◆</i><b>30-DAY GUARANTEE</b><i>◆</i><b>NO HUSTLE</b><i>◆</i><b>NO NOISE</b><i>◆</i></span><span aria-hidden="true"><b>READ IN ONE EVENING</b><i>◆</i><b>START TONIGHT</b><i>◆</i><b>INSTANT DOWNLOAD</b><i>◆</i><b>30-DAY GUARANTEE</b><i>◆</i><b>NO HUSTLE</b><i>◆</i><b>NO NOISE</b><i>◆</i></span></div></div>
   <p class="who">For anyone who provided for everyone and still feels behind.</p>
-  <h1><span>Protect what you earn. Put your house in order. Pass it down...</span> <span>Without earning more, without the hustle...</span> <span>Even if nobody taught you the rules.</span></h1>
+  <h1><span class="hl">Protect what you earn. Put your house in order. Pass it down...</span> <span>Without earning more, without the hustle...</span> <span>Even if nobody taught you the rules.</span></h1>
   <p class="after">You can read the whole thing in one quiet evening and start tomorrow in the morning.</p>
-  <p class="meta">Digital book · Instant download · 30-day guarantee</p>
+  <div class="proof" aria-label="Reader rating placeholder">
+    <div class="faces" aria-hidden="true">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg></span>
+    </div>
+    <div class="proof-txt">
+      <p class="stars" aria-hidden="true">★ ★ ★ ★ ★</p>
+      <p class="count"><b>[rating] · [readers]+ readers</b> putting their house in order</p>
+    </div>
+  </div>
   <div class="photo" role="img" aria-label="Portrait of Elias Ward coming soon"><div aria-hidden="true"><b>EW</b><span>Portrait coming soon</span></div></div>
 </div>
 
