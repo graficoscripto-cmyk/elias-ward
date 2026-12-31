@@ -5,420 +5,348 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0D2B1D">
 <meta name="robots" content="noindex,nofollow">
-<title>Earn. Protect. Pass On. by Elias Ward</title>
+<title>Elias Ward · The Ward Family Library</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap">
 <style>
-:root{--green:#0D2B1D;--deep:#071A12;--deepest:#031009;--mid:#17452E;--mid2:#123824;--gold:#C9A24B;--champ:#E8C97A;--bronze:#7A5B12;--cream:#F7EFDB;--cream2:#F4ECD9;--parch:#EADFC4;--parch2:#E2D5B8;--ink:#17251C;--soft:#3D4A40;--serif:'Montserrat',system-ui,sans-serif;--name:'Cormorant Garamond',Georgia,serif;--head:'Playfair Display',Georgia,serif;--sign:'Montserrat',system-ui,sans-serif}
+:root{--green:#0D2B1D;--deep:#071A12;--gold:#C9A24B;--champ:#E8C97A;--bronze:#7A5B12;--cream:#F7EFDB;--parch:#EADFC4;--ink:#17251C;--head:'Playfair Display',Georgia,serif;--name:'Cormorant Garamond',Georgia,serif;--body:'Montserrat',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:17px/1.62 var(--serif);color:var(--ink);background:var(--cream);overflow-x:hidden;-webkit-tap-highlight-color:rgba(201,162,75,.25)}
-h1,h2,h3{font-family:var(--head);font-weight:700;text-wrap:balance}
-h2{font-size:26px;line-height:1.28;margin-bottom:22px}
-section h2::after{content:"◆";display:block;margin-top:12px;font:9px/1 var(--serif);color:var(--gold);letter-spacing:0}
-h3{font-size:22px;line-height:1.25}
+body{font:400 15px/1.75 var(--body);color:var(--ink);background:var(--cream);overflow-x:hidden}
+h1,h2,h3{font-family:var(--head);text-wrap:balance}
 p{text-wrap:pretty}
-.wrap{max-width:640px;margin:0 auto;padding:0 22px}
-.wide{max-width:980px}
-section{padding:64px 0;border-top:1px solid rgba(201,162,75,.55);scroll-margin-top:8px}
-.dark{background:var(--green);color:var(--cream)}
-.alt{background:var(--cream2)}
-.center{text-align:center}
-.brand{letter-spacing:.24em;text-transform:uppercase;color:var(--champ);font-size:16px;white-space:nowrap}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--champ);outline-offset:3px}
-.alt a:focus-visible,.light button:focus-visible,summary:focus-visible{outline-color:var(--bronze)}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--cream);color:var(--ink);padding:8px 12px;z-index:5}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+.hero a:focus-visible,.close a:focus-visible,.feat :focus-visible{outline-color:var(--champ)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{max-width:600px;margin:0 auto;padding:0 22px}
 
-.btn{display:flex;align-items:center;justify-content:center;min-height:54px;width:100%;background:var(--gold);color:var(--deep);border:0;border-radius:4px;font:700 17px/1.2 var(--sign);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;touch-action:manipulation;transition:background-color .15s}
-.btn{position:relative;overflow:hidden;background:linear-gradient(180deg,#E8C97A,#C9A24B)}
-.btn:hover{filter:brightness(1.07)}
-.btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 4.5s ease-in-out infinite}
-@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+.btn{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;width:100%;min-height:52px;padding:14px 16px;border:0;border-radius:6px;background:linear-gradient(135deg,var(--champ),var(--gold));color:var(--deep);font:700 13px/1.35 var(--body);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;touch-action:manipulation}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(247,239,219,.6),transparent);animation:shine 4.8s ease-in-out infinite}
+@keyframes shine{0%,62%{left:-60%}100%{left:130%}}
 
-/* top sign + ticker */
-.top{position:relative;z-index:2;background:linear-gradient(180deg,#0B5232,#063A22);border-bottom:2px solid var(--gold);box-shadow:0 8px 22px rgba(0,0,0,.45)}
-header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;max-width:1060px;margin:0 auto}
-.brand{font:700 24px/1.1 var(--sign);letter-spacing:.09em;text-transform:uppercase;color:#F6DC93;white-space:nowrap;text-shadow:0 1px 0 #3a2a05,0 0 18px rgba(232,201,122,.35)}
-header .btn{width:auto;min-height:44px;padding:0 13px;font-size:13px;flex:none}
-.ticker{position:relative;z-index:1;overflow:hidden;background:var(--deepest);border-bottom:1px solid rgba(201,162,75,.6);color:var(--champ);font:600 12px/1 var(--sign);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
-.ticker div{display:flex;width:max-content;animation:tick 26s linear infinite}
-.ticker span{padding:11px 0}
-.ticker i{font-style:normal;color:var(--gold);padding:0 16px;font-size:9px}
-@keyframes tick{to{transform:translateX(-50%)}}
-
-/* spotlight + particles (particles always sit behind content) */
-.lit{position:relative;isolation:isolate;overflow:hidden}
-.fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.hero{color:var(--cream);background:var(--deep);padding-bottom:56px}
-.dark{background:var(--deep);color:var(--cream)}
-.hero::before,.dark::before{content:"";position:absolute;z-index:-2;top:0;left:0;width:100%;height:100%;background:radial-gradient(520px 520px at 0 0,rgba(92,190,128,.55),rgba(42,122,80,.34) 34%,rgba(19,66,43,.22) 62%,transparent 100%);transform-origin:0 0;animation:breathe 7s ease-in-out infinite alternate}
-.hero::after{content:"";position:absolute;z-index:-2;top:0;left:0;width:150%;height:900px;background:conic-gradient(from 90deg at 0 0,transparent 14deg,rgba(176,240,196,.13) 27deg,transparent 38deg,rgba(176,240,196,.09) 50deg,transparent 64deg);-webkit-mask-image:radial-gradient(closest-side at 50% 50%,#000,#000);mask-image:radial-gradient(100% 100% at 0 0,#000 20%,transparent 78%);transform-origin:0 0;animation:sway 9s ease-in-out infinite alternate}
-@keyframes breathe{from{opacity:.75;transform:scale(1)}to{opacity:1;transform:scale(1.14)}}
+/* HERO */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--green);color:var(--cream);padding-bottom:44px}
+.hero::before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(560px 560px at 0 0,rgba(64,140,96,.62),rgba(23,69,46,.45) 46%,transparent 100%),linear-gradient(transparent 55%,var(--deep));transform-origin:0 0;animation:breathe 7s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;z-index:-2;top:0;left:0;width:150%;height:820px;background:conic-gradient(from 90deg at 0 0,transparent 14deg,rgba(234,223,196,.09) 27deg,transparent 38deg,rgba(234,223,196,.065) 50deg,transparent 64deg);-webkit-mask-image:radial-gradient(100% 100% at 0 0,#000 20%,transparent 78%);mask-image:radial-gradient(100% 100% at 0 0,#000 20%,transparent 78%);transform-origin:0 0;animation:sway 9s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.78}to{opacity:1}}
 @keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.ticker{overflow:hidden;white-space:nowrap;background:rgba(13,43,29,.55);border-bottom:1px solid var(--gold);color:var(--champ);font:600 10px/1 var(--body);letter-spacing:.2em}
+.ticker>div{display:flex;width:max-content;animation:tick 44s linear infinite}
+.ticker span{padding:14px 0;white-space:pre}
+@keyframes tick{to{transform:translateX(-50%)}}
+.brand{text-align:center;font:500 23px/1 var(--name);letter-spacing:.3em;padding:20px 12px 0;text-indent:.3em;color:var(--champ)}
+.brand::after{content:"";display:block;width:54px;height:1px;margin:14px auto 0;background:var(--gold)}
+.who{text-align:center;text-transform:uppercase;font:700 11px/1.8 var(--body);letter-spacing:.24em;color:var(--champ);max-width:520px;margin:0 auto;padding:18px 28px 0;text-wrap:balance}
+h1{text-align:center;font-weight:700;font-size:28px;line-height:1.2;max-width:800px;margin:16px auto 0;padding:0 18px}
+h1 span{display:block;text-wrap:balance}
+.after{text-align:center;font:500 15.5px/1.6 var(--body);color:var(--parch);max-width:520px;margin:16px auto 0;padding:0 30px;text-wrap:balance}
+.meta{text-align:center;font:400 11px/1.6 var(--body);color:var(--parch);padding:12px 12px 0;letter-spacing:.02em}
+.photo{width:min(100% - 34px,420px);aspect-ratio:1/1;margin:20px auto 0;position:relative;border-radius:18px;border:1px solid var(--gold);background:radial-gradient(90% 80% at 22% 0,#2C6B49,var(--green) 56%,var(--deep));box-shadow:0 20px 44px rgba(0,0,0,.45);display:grid;place-items:center;text-align:center;color:var(--champ);overflow:hidden}
+.photo::before{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,75,.55);border-radius:10px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.photo b{display:block;font:500 64px/1 var(--name);letter-spacing:.08em}
+.photo span{display:block;margin-top:10px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--parch)}
 
-.qual{text-align:center;text-transform:uppercase;letter-spacing:.16em;font:600 12px/1.75 var(--sign);color:var(--champ);padding:24px 34px 14px}
-h1{text-align:center;font-size:28px;line-height:1.24;font-weight:600;color:#FFF8E6;padding:0 16px}
-h1 span{display:block}
-h1 span:last-child{font-style:italic;color:var(--champ)}
-.rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px auto;color:var(--gold);font-size:9px}
-.rule::before,.rule::after{content:"";width:46px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
-.rule::after{transform:scaleX(-1)}
-.sub{text-align:center;font:500 italic 20px/1.45 var(--head);color:var(--parch);max-width:620px;margin:0 auto;padding:0 28px;text-wrap:balance}
-.best{text-align:center;font-size:16px;line-height:1.6;color:var(--cream);max-width:520px;margin:18px auto 0;padding:0 28px;text-wrap:pretty}
-.best b{display:block;font:700 19px/1.4 var(--head);color:var(--champ)}
-.avatar{width:min(100% - 44px,400px);aspect-ratio:1/1;margin:28px auto 22px;border:1px solid var(--gold);outline:1px solid rgba(201,162,75,.55);outline-offset:6px;border-radius:4px;background:radial-gradient(90% 80% at 20% 0,#2C6B49,var(--mid2) 55%,var(--deepest));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--champ);box-shadow:0 18px 44px rgba(0,0,0,.45);overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover}
-.avatar b{font:700 54px/1 var(--sign)}
-.avatar span{font-size:13px;color:var(--parch)}
-.herocta{width:min(100% - 44px,400px);margin:0 auto}
+/* READING SECTIONS */
+section{padding:56px 0;scroll-margin-top:0}
+.par{background:var(--parch)}
+.intro{text-align:center;padding-top:40px}
+.ident{font:700 11px/1.9 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--bronze)}
+.intro .text{margin-top:14px}
+.ai{margin-top:16px;font-size:12.5px;line-height:1.7;font-style:italic;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:10px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0;border:1px solid var(--gold);border-radius:10px;background:var(--parch)}
+.stats div{padding:14px 6px;font-size:11px;line-height:1.5}
+.stats div+div{border-left:1px solid var(--gold)}
+.stats b{display:block;font:700 18px/1.3 var(--head);margin-bottom:6px;white-space:nowrap}
+.pill{border-radius:999px}
+.fine{margin-top:14px;font-size:12px;line-height:1.8}
+.eyebrow{text-align:center;font:700 11px/1.6 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--bronze)}
+h2{text-align:center;font-weight:600;font-size:26px;line-height:1.28;margin-top:12px}
+h2 em{display:block;font-style:normal;color:var(--bronze)}
+.lead{text-align:center;margin-top:14px}
+.results{list-style:none;margin-top:30px;display:grid;gap:12px}
+.results li{display:grid;grid-template-columns:40px 1fr;gap:14px;background:var(--parch);border:1px solid rgba(201,162,75,.6);border-radius:10px;padding:18px 16px}
+.ico{width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--bronze)}
+.ico svg{width:20px;height:20px}
+h3{font-weight:700;font-size:17px;line-height:1.35}
+.results p,.paths p{font-size:13.5px;line-height:1.7;margin-top:4px}
 
-.offer{position:relative;max-width:440px;margin:0 auto;padding:0 22px;text-align:center}
-.offer h2{font-size:25px;color:var(--cream);margin:30px 0 2px}.offer h2::after{content:none}
-.offer .by{color:var(--champ);font-style:italic}
-.offer .mech{font-weight:700;margin:10px 0 8px}
-.price{display:flex;justify-content:center;align-items:baseline;gap:14px;margin:18px 0 16px}
-.price b{font-size:34px;color:var(--champ)}
-.price span{font-size:15px;color:var(--parch)}
-.price s{text-decoration-thickness:1px}
+.paths{list-style:none;margin:30px 0 26px;position:relative}
+.paths::before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:1px;background:var(--gold)}
+.paths li{position:relative;display:grid;grid-template-columns:40px 1fr;gap:14px;padding:12px 0}
+.paths i{font:700 14px/1 var(--head);font-style:normal;width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);background:var(--cream);display:grid;place-items:center}
+.par .paths i{background:var(--parch)}
+.paths h3{font-size:16px}
+.paths p{margin-top:8px}
 
-/* book object */
-.book{width:196px;font-family:var(--head);aspect-ratio:2/3;margin:0 auto;position:relative;background:linear-gradient(100deg,var(--deepest) 0 5%,var(--mid) 7%,var(--mid2) 45%,var(--deep));border-radius:2px 7px 7px 2px;box-shadow:10px 16px 34px rgba(0,0,0,.55),inset -1px 0 0 rgba(232,201,122,.35);color:var(--champ);text-align:center;display:flex;flex-direction:column;align-items:center;padding:24px 18px 22px 24px}
-.book::before{content:"";position:absolute;inset:10px 10px 10px 18px;border:1px solid var(--gold);outline:1px solid rgba(201,162,75,.45);outline-offset:-5px}
-.book svg{width:54px;margin-top:6px}
-.book strong{color:var(--champ);font-size:29px;line-height:1.14;margin:auto 0}
-.book strong span{display:block}
-.book small{font-size:10px;line-height:1.6}
-.book em{font-size:13px;font-style:normal;letter-spacing:.2em;text-transform:uppercase;margin-top:8px}
+.pain{margin-top:28px;display:grid;gap:12px}
+.pain div{background:var(--cream);border:1px solid rgba(201,162,75,.6);border-top:3px solid var(--gold);border-radius:10px;padding:18px;text-align:center}
+.pain h3{color:var(--bronze)}
+.pain p{font-size:13.5px;line-height:1.7;margin-top:6px}
+.said{text-align:center;margin-top:28px}
+.box{margin-top:28px;text-align:center;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:4px;border-radius:8px;padding:26px 18px;background:var(--cream)}
+.box strong{display:block;font:700 17px/1.5 var(--head)}
+.box p{margin-top:14px}
 
-.scene h2{font-size:27px}
-.dark h2{color:#FFF8E6}
-.dark .turn{color:var(--champ)}
-.scene p+p{margin-top:14px}
-.scene .turn{font-size:20px;line-height:1.5;margin-top:32px;padding-top:28px;border-top:1px solid var(--gold);font-style:italic}
-.absolve{background:var(--parch);border:1px solid rgba(201,162,75,.6);border-left:5px solid var(--gold);border-radius:4px;padding:28px 22px}
-.absolve h2{font-size:26px}
-.absolve p+p{margin-top:14px}
+.plans{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px;max-width:460px;margin-left:auto;margin-right:auto;padding:0 18px}
+.plan{background:var(--cream);border:1px solid var(--gold);border-radius:14px;padding:26px 20px 22px;text-align:center;display:flex;flex-direction:column;scroll-margin-top:12px}
+.plan.feat{background:var(--green);color:var(--cream);border-width:2px;box-shadow:0 16px 36px rgba(7,26,18,.35)}
+.tag{align-self:center;border:1px solid var(--gold);border-radius:999px;padding:4px 14px;font:700 10.5px/1.6 var(--body);letter-spacing:.18em;text-transform:uppercase}
+.feat .tag{background:var(--gold);color:var(--deep)}
+.num{font:600 26px/1 var(--head);margin-top:16px}
+.fmt{font:700 10.5px/1.6 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);margin-top:8px}
+.feat .fmt{color:var(--champ)}
+.plan h3{font-size:21px;margin-top:10px}
+.plan .line{font:italic 500 15px/1.5 var(--head);margin-top:8px}
+.plan .desc{font-size:13.5px;line-height:1.7;margin-top:10px}
+.stage{margin-top:18px;min-height:240px;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;place-items:center;border:1px solid rgba(201,162,75,.55);border-radius:10px;background:var(--parch);padding:22px 8px}
+.feat .stage{background:var(--deep)}
+.book{width:128px;aspect-ratio:2/3;position:relative;border-radius:2px 7px 7px 2px;background:linear-gradient(100deg,var(--deep) 0 5%,#17452E 8%,var(--green) 60%);color:var(--champ);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:20px 8px 18px 12px;box-shadow:8px 12px 24px rgba(0,0,0,.4);font-family:var(--head)}
+.book::before{content:"";position:absolute;inset:8px 8px 8px 13px;border:1px solid var(--gold)}
+.book strong{font-size:18px;line-height:1.3}
+.book em{font:600 8px/1 var(--body);letter-spacing:.2em;text-transform:uppercase}
+.book .mark{font-size:9px}
+.book.alt{background:linear-gradient(100deg,var(--deep) 0 5%,var(--green) 8%,var(--deep) 70%)}
+.book.par{background:var(--cream);color:var(--ink)}
+.book.br{background:linear-gradient(100deg,#5c440d 0 5%,var(--bronze) 9%);color:var(--cream)}
+.shelf{width:100%;min-width:0;display:flex;justify-content:center;align-items:flex-end;padding:0 4px}
+.book.s{flex:0 1 80px;min-width:0;width:80px;padding:12px 4px 10px 8px;margin-left:-4px}
+.book.s strong{font-size:10.5px}.book.s em{font-size:6px;letter-spacing:.1em}.book.s::before{inset:5px 4px 5px 8px}
+.keep{font-size:12px;margin-top:14px}
+.price{margin:8px 0 14px;display:flex;justify-content:center;align-items:baseline;gap:12px;font-family:var(--head)}
+.price b{font-size:34px;line-height:1.2}
+.price s{font-size:18px}
+.feat .price b{color:var(--champ)}
+.checks{list-style:none;text-align:left;margin-top:16px;font-size:13px;line-height:1.55}
+.checks li{display:grid;grid-template-columns:18px 1fr;gap:8px;padding:9px 0;border-bottom:1px solid rgba(201,162,75,.45)}
+.checks li.off{color:#5d665d}
+.feat .checks li.off{color:#b5b29f}
+.lk{width:14px;height:14px;margin-top:3px}
+.below{font-size:12.5px;line-height:1.7;margin-top:14px}
+.below a{display:inline-block;padding:6px 0}
 
-.steps{list-style:none;display:grid;gap:14px}
-.steps li{background:linear-gradient(135deg,#1D5538,var(--mid2) 60%);border:1px solid rgba(201,162,75,.6);border-radius:6px;padding:22px 20px;display:grid;grid-template-columns:44px 1fr;column-gap:14px}
-.steps i{grid-row:span 2;font-style:normal;width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--champ);font-size:19px}
-.steps h3{color:var(--champ);align-self:center}
-.steps p{margin-top:6px}
+.complete{max-width:460px;margin:28px auto 0;padding:0 18px}
+.complete>div{border:1px dashed var(--bronze);border-radius:14px;background:var(--cream);padding:24px 20px;text-align:center}
+.complete h3{font-size:21px;margin-top:12px}
+.complete p.d{font-size:13.5px;margin-top:8px}
 
-.checks{list-style:none}
-.checks li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid rgba(201,162,75,.45)}
-.checks li::before{content:"✓";color:var(--bronze);font-weight:700;width:24px;height:24px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:13px;margin-top:2px}
+.guar{text-align:center}
+.seal{width:104px;height:104px;margin:0 auto 20px;border-radius:50%;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:5px;display:grid;place-content:center;color:var(--bronze);line-height:1}
+.seal b{font:700 34px/1 var(--head)}.seal span{font-size:11px;margin-top:4px;letter-spacing:.18em;text-transform:uppercase}
+.guar h2{margin-top:0}
+.who-not{margin-top:22px;padding-top:20px;border-top:1px solid var(--gold);font-size:13.5px}
 
-.parts{display:grid;gap:14px}
-.parts article{background:var(--parch);color:var(--ink);border:1px solid rgba(201,162,75,.65);border-radius:6px;padding:22px 20px}
-.parts .no{color:var(--bronze);font-style:italic;font-size:15px}
-.parts h3{margin:2px 0 8px}
-
-table{background:var(--cream);color:var(--ink);width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;line-height:1.45;border:1px solid var(--gold)}
-th,td{padding:14px 12px;text-align:left;vertical-align:top;border-bottom:1px solid rgba(201,162,75,.5)}
-th{background:var(--parch2);font-size:16px}
-th+th{background:var(--green);color:var(--champ)}
-td{color:var(--soft)}
-td+td{background:var(--parch);color:var(--ink);font-weight:700}
-
-.fit{display:grid;gap:14px}
-.fit div{color:var(--ink);border:1px solid rgba(201,162,75,.65);border-radius:6px;padding:20px;background:var(--parch)}
-.fit div+div{background:var(--cream2)}
-.fit h3{font-size:20px;margin-bottom:6px}
-
-.editions{display:grid;gap:18px}
-.ed{background:var(--cream);border:1px solid rgba(201,162,75,.75);border-radius:6px;padding:24px 20px;display:flex;flex-direction:column;text-align:center}
-.ed h3{font-size:22px}
-.ed .p{font-size:30px;font-weight:700;margin:10px 0 2px;font-variant-numeric:tabular-nums}
-.ed .was{font-size:14px;color:var(--soft)}
-.ed p.d{margin:8px 0 20px;flex:1}
-.ed.main{background:var(--green);color:var(--cream);border:2px solid var(--gold);padding:32px 20px;box-shadow:0 14px 34px rgba(7,26,18,.3)}
-.ed.main h3{font-size:26px}.ed.main .p{color:var(--champ);font-size:40px}.ed.main .was{color:var(--parch)}
-.bumps{margin-top:32px;border:1px dashed var(--bronze);border-radius:6px;padding:22px 20px}
-.bumps h3{font-size:20px;margin-bottom:8px}
-.bumps li{list-style:none;padding:12px 0;border-top:1px solid rgba(201,162,75,.5)}
-
-.seal{width:118px;height:118px;margin:0 auto 24px;border-radius:50%;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--bronze);line-height:1}
-.dark .seal{color:var(--champ)}
-.seal b{font-size:40px}.seal span{font-size:13px;margin-top:5px}
-.portrait{width:200px;aspect-ratio:4/5;margin:0 auto 26px;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;background:linear-gradient(var(--mid),var(--deep));color:var(--champ);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
-.portrait b{font-size:46px;font-weight:400}.portrait span{font-size:13px;color:var(--parch)}
-.disc{font-size:14px;line-height:1.6;color:var(--soft);margin-top:18px;padding-top:18px;border-top:1px solid rgba(201,162,75,.5)}
-
-details p{font-size:16px}
-.dark details p{color:var(--parch)}
-.dark summary::after{color:var(--champ)}
-details{border-bottom:1px solid rgba(201,162,75,.65)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px;padding:12px 0;font-weight:700}
+.faq{margin-top:24px}
+details{border-bottom:1px solid var(--gold)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:58px;padding:12px 0;font-weight:600;font-size:14px;line-height:1.55}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--bronze);font-size:24px}
+summary::after{content:"+";font-size:22px;color:var(--bronze)}
 details[open] summary::after{content:"−"}
-details p{padding:0 0 16px;color:var(--soft)}
+details p{padding-bottom:16px;font-size:13.5px}
 
-.close h2{font-size:28px;line-height:1.18;color:var(--cream)}
-.close .btn{margin:28px 0}
-.ps{font-size:15px;color:var(--champ)}
-footer{background:var(--deepest);color:var(--parch);position:relative;text-align:center;font-size:13px;line-height:1.7;padding:36px 22px calc(36px + env(safe-area-inset-bottom));border-top:1px solid rgba(201,162,75,.45)}
-footer .brand{display:block;margin-bottom:14px;font-size:20px}
-footer p+p{margin-top:8px}
-dialog{margin:auto;border:2px solid var(--gold);border-radius:6px;background:var(--cream);color:var(--ink);padding:24px;width:min(360px,calc(100% - 32px));text-align:center;overscroll-behavior:contain}
-dialog::backdrop{background:rgba(3,16,9,.75)}
-dialog p{margin:10px 0 18px}
+.close{background:var(--green);color:var(--cream);text-align:center;padding:60px 0;border-top:2px solid var(--gold)}
+.close h2{margin-top:0}
+.close p{margin:18px 0 26px;color:var(--parch)}
+footer{background:var(--deep);color:var(--parch);text-align:center;font-size:12px;line-height:1.8;padding:38px 24px calc(38px + env(safe-area-inset-bottom));border-top:1px solid var(--gold)}
+footer .brand{padding:0;margin-bottom:16px;font-size:19px}
+footer p{max-width:520px;margin:10px auto 0}
 
+dialog{margin:auto;width:min(360px,calc(100% - 28px));border:2px solid var(--gold);border-radius:10px;background:var(--cream);color:var(--ink);padding:22px 20px;text-align:center;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(7,26,18,.8)}
+dialog h3{font-size:20px}
+.flag{display:inline-block;font:700 10px/1.6 var(--body);letter-spacing:.16em;text-transform:uppercase;border:1px dashed var(--bronze);border-radius:4px;padding:3px 10px;margin-bottom:12px}
+dialog .sel{margin:8px 0;font-weight:600}
+#bumps{text-align:left;border:0;margin:14px 0 0}
+#bumps legend{font-size:12px;font-weight:700}
+#bumps label{display:flex;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid var(--gold);font-size:13px;cursor:pointer}
+#bumps input{width:18px;height:18px;accent-color:var(--bronze);flex:none}
+.total{margin:14px 0;font:700 18px/1.4 var(--head)}
+
+@media (max-width:359px){.ticker{font-size:9px}.brand{font-size:20px}h1{font-size:25px}.who{font-size:10px;letter-spacing:.18em;padding-inline:18px}.meta{font-size:10px}.stats b{font-size:15px}.book.s{padding-inline:5px 1px}.book.s strong{font-size:8.5px}.plan{padding-inline:16px}}
 @media (min-width:820px){
-  body{font-size:18px}
-  h1{font-size:42px;max-width:760px;margin:0 auto}
-  h2{font-size:32px}
-  .qual{padding-top:44px;font-size:13px}
-  .sub{font-size:23px}
-  .brand{font-size:30px}
-  header .btn{font-size:15px;padding:0 24px}
-  .close h2{font-size:36px}
-  .offer{max-width:860px;margin-top:0;display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;margin-top:48px;text-align:left}
-  .offer .book{width:260px}.offer .book strong{font-size:39px}
-  .offer h2{margin-top:0;font-size:32px}.offer .price{justify-content:flex-start}
-  .steps,.parts{grid-template-columns:repeat(3,1fr)}
-  .steps li{grid-template-columns:1fr;text-align:center;justify-items:center;row-gap:8px}.steps i{grid-row:auto}
-  .fit{grid-template-columns:1fr 1fr}
-  .editions{grid-template-columns:1fr 1fr;align-items:stretch}
-  .wrap.wide{max-width:1100px}
-  .close .btn{max-width:340px;margin-left:auto;margin-right:auto}
+ body{font-size:16px}
+ .ticker{font-size:11px}.brand{font-size:30px;padding-top:28px}
+ .who{font-size:12.5px;max-width:700px;padding-top:24px}
+ h1{font-size:42px;margin-top:20px}
+ .after{font-size:18px;max-width:700px}.meta{font-size:13px}
+ .photo{width:460px}
+ h2{font-size:36px}
+ .results{grid-template-columns:1fr 1fr}.results-wrap{max-width:900px}
+ .pain{grid-template-columns:repeat(3,1fr)}.pain-wrap{max-width:900px}
+ .plans{grid-template-columns:repeat(3,1fr);max-width:1080px;align-items:stretch}
+ .plan .desc{min-height:96px}
+ .complete{max-width:620px}
+ .close .btn{max-width:380px;margin:0 auto}
 }
-@media (min-width:1040px){.editions{grid-template-columns:repeat(4,1fr)}}
-@media (max-width:359px){.brand{font-size:19px;letter-spacing:.05em}header{padding:12px}header .btn{font-size:11px;padding:0 9px}h1{font-size:25px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-
-/* type scale: measured on the reference at 390px */
-body{font-size:15.5px;line-height:1.8;font-weight:300}
-strong,summary,th{font-weight:600}
-h2,.scene h2,.absolve h2,.close h2,.offer h2{font:500 27px/1.2 var(--name)}
-.dark h2{color:#FFF8E6}.alt h2,.absolve h2,.light h2{color:var(--ink)}
-h3,.ed h3,.ed.main h3,.fit h3,.bumps h3{font:600 21px/1.25 var(--name)}
-.brand{font:500 21px/1.1 var(--name);letter-spacing:.2em;text-shadow:none;color:#E4C878}
-header{padding:9px 16px;min-height:57px}
-header .btn{min-height:36px;padding:0 13px;font-size:10px;letter-spacing:.12em}
-.btn{font:600 13px/1.2 var(--sign);letter-spacing:.14em;min-height:50px;border-radius:2px}
-.ticker{font:600 9.5px/1 var(--sign);letter-spacing:.22em}
-.ticker span{padding:13px 0}.ticker i{font-size:8px;padding:0 20px}
-.qual{font:700 11.5px/1.75 var(--sign);letter-spacing:.3em;color:#C9A84C;padding:30px 24px 16px}
-h1{font:700 28.8px/1.16 var(--head);padding:0 20px;max-width:640px;margin:0 auto}
-h1 span{display:inline}
-h1 span:last-child{display:block;font-style:normal;color:#FFF8E6}
-.sub{font:600 18px/1.4 var(--head);color:var(--parch);margin:16px auto 0;padding:0 30px}
-.best{font:500 15.2px/1.55 var(--serif);color:#E4C878;margin-top:20px;padding:0 28px;max-width:500px}
-.proof{display:flex;align-items:center;gap:14px;width:min(100% - 34px,400px);margin:26px auto 0;padding:12px 20px;border:1px dashed rgba(201,168,76,.6);border-radius:999px;background:rgba(201,168,76,.06)}
-.proof div{display:flex;flex:none}
-.proof i{width:30px;height:30px;border-radius:50%;border:2px solid var(--deep);background:linear-gradient(#2C6B49,#123824);margin-left:-10px}
-.proof i:first-child{margin-left:0}
-.proof p{font-size:11.5px;line-height:1.5;color:#BFD6C6;text-align:left}
-.proof p b{display:block;font-weight:400;font-size:13px;letter-spacing:3px;color:#E4C878}
-.avatar{width:min(100% - 34px,400px);border-radius:18px;outline:0;margin:24px auto 20px}
-.avatar b{font:500 48px/1 var(--name)}
-.avatar span,.fit div,.parts article p,.disc{font-size:13.5px}
-table{font-size:13px}th{font-size:13.5px}
-.scene .turn{font:italic 400 15.7px/1.85 var(--serif)}
-.steps i,.seal b,.ed .p,.ed.main .p,.price b{font-family:var(--name);font-weight:600}
-.book strong,.book svg~strong{font-family:var(--head)}
-footer{font-size:12px}footer .brand{font-size:18px}
-section:not(.dark){font-weight:400}header .btn{min-height:40px}
-@media (max-width:359px){.brand{font-size:17px;letter-spacing:.14em}header .btn{font-size:9px;padding:0 9px}h1{font-size:25px}}
-@media (min-width:820px){body{font-size:17px}h1{font-size:44px;max-width:820px}h2,.scene h2,.close h2,.offer h2{font-size:36px}.qual{font-size:13px;padding-top:48px}.sub{font-size:22px}.best{font-size:17px;max-width:620px}.brand{font-size:26px}header .btn{font-size:12px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.ticker>div{width:auto}.ticker span{white-space:pre-wrap;text-align:center;padding:10px 12px;line-height:1.9}.ticker span+span{display:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="house" viewBox="0 0 64 44"><path d="M2 26 32 3l30 23M11 23v19h42V23M26 42V29h12v13" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
-
-<div class="top"><header><span class="brand" translate="no">Elias Ward</span><a class="btn" href="#editions">Begin Here</a></header></div>
-<div class="ticker" aria-hidden="true"><div><span>Earn<i>◆</i>Protect<i>◆</i>Pass On<i>◆</i>A house in order<i>◆</i>Protect what you earn<i>◆</i></span><span>Earn<i>◆</i>Protect<i>◆</i>Pass On<i>◆</i>A house in order<i>◆</i>Protect what you earn<i>◆</i></span></div></div>
-<main id="main">
-<div class="hero lit">
-  <p class="qual">For anyone who earns, but never feels ahead.</p>
-  <h1><span>Protect what you earn.</span> <span>Put your house in order.</span> <span>Pass it on with dignity.</span></h1>
-  <div class="rule" aria-hidden="true">◆</div>
-  <p class="sub">Without earning more, without hustle or noise… even if nobody taught you the rules.</p>
-  <p class="best">And the best part? You can read the whole thing in a single evening… and start putting your house in order the same night.</p>
-  <div class="proof"><div aria-hidden="true"><i></i><i></i><i></i><i></i></div><p><b aria-hidden="true">☆☆☆☆☆</b>Social proof space: real reader rating goes here</p></div>
-  <div class="avatar" role="img" aria-label="Portrait of Elias Ward coming soon"><b aria-hidden="true">EW</b><span aria-hidden="true">Avatar image · 1:1</span></div>
-  <div class="herocta"><a class="btn" href="#book">Begin Here</a></div>
+<main>
+<div class="hero">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="ticker"><div><span>READ IN ONE EVENING ◆ START TONIGHT ◆ INSTANT DOWNLOAD ◆ 30-DAY GUARANTEE ◆ NO HUSTLE ◆ NO NOISE ◆ READ IN ONE EVENING ◆ START TONIGHT ◆ INSTANT DOWNLOAD ◆ 30-DAY GUARANTEE ◆ NO HUSTLE ◆ NO NOISE ◆ </span><span aria-hidden="true">READ IN ONE EVENING ◆ START TONIGHT ◆ INSTANT DOWNLOAD ◆ 30-DAY GUARANTEE ◆ NO HUSTLE ◆ NO NOISE ◆ READ IN ONE EVENING ◆ START TONIGHT ◆ INSTANT DOWNLOAD ◆ 30-DAY GUARANTEE ◆ NO HUSTLE ◆ NO NOISE ◆ </span></div></div>
+  <p class="brand" translate="no">ELIAS WARD</p>
+  <p class="who">For anyone who provided for everyone and still feels behind.</p>
+  <h1><span>How to protect what you earn, put your house in order, and pass it down for generations...</span> <span>Without earning more, without the hustle...</span> <span>Even if nobody taught you the rules.</span></h1>
+  <p class="after">You can read the whole thing in one quiet evening and start tomorrow in the morning.</p>
+  <p class="meta">Digital book · Instant download · 30-day guarantee</p>
+  <div class="photo" role="img" aria-label="Portrait of Elias Ward coming soon"><div aria-hidden="true"><b>EW</b><span>Portrait coming soon</span></div></div>
 </div>
 
-<section id="book" class="dark lit"><div class="wrap wide">
-  <div class="offer">
-      <div class="book" role="img" aria-label="Book cover: Earn. Protect. Pass On. by Elias Ward">
-        <svg aria-hidden="true"><use href="#house"/></svg>
-        <strong translate="no"><span>Earn.</span><span>Protect.</span><span>Pass On.</span></strong>
-        <small>Protect. Arrange. Pass On.</small><em>Elias Ward</em>
-      </div>
-      <div>
-        <h2 translate="no">Earn. Protect. Pass On.</h2>
-        <p class="by">by Elias Ward</p>
-        <p class="mech">Protect. Arrange. Pass On.</p>
-        <p>A plain, calm guide to protect what you earn, arrange your house, and pass on security, dignity, and freedom to the next generation.</p>
-        <p class="price"><b>US$27</b><span>Regular price <s>US$47</s></span></p>
-        <a class="btn" href="#editions">Begin Here</a>
-      </div>
-    </div>
+<section id="library" class="intro"><div class="wrap">
+  <p class="ident">Elias Ward · The Ward Family Library · Digital eBooks (PDF)</p>
+  <p class="text">The main book, 21 quiet lessons, and the practical companions for putting your house in order. Start reading tonight and give every dollar, paper, and rule its place.</p>
+  <p class="ai">Elias Ward is an AI-crafted character. The writing and support behind this page are the work of a real human team.</p>
+  <div class="stats">
+    <div><b>3 moves</b>Protect · Arrange · Pass On</div>
+    <div><b>1 evening</b>Read the whole thing and begin tomorrow morning</div>
+    <div><b>30 days</b>Guarantee before you decide</div>
+  </div>
+  <a class="btn pill" href="#plans">3 Ways To Start · from $19 →</a>
+  <p class="fine">Start small tonight. Keep what you buy.<br>Instant PDF download · One-time payment<br>30-day money-back guarantee · or <a href="#plans">see all 3 paths</a></p>
 </div></section>
 
-<section class="dark lit scene"><div class="wrap">
-  <h2>The bill arrives. The table goes quiet. Everyone looks at you.</h2>
-  <p>You worked. You earned. You did what you were told.</p>
-  <p>But somehow, there is never enough left to breathe.</p>
-  <p class="turn">Strong families pass down more than money. They pass down order, calm, and a way to live with dignity.</p>
+<section class="par"><div class="wrap results-wrap">
+  <p class="eyebrow">❖ When You Finish The Book</p>
+  <h2>Here's What Changes <em>When Your House Is In Order.</em></h2>
+  <ul class="results"><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Stop losing money without noticing</h3><p>Find the subscriptions, fees, and habits quietly draining your account, and take that money back.</p></div></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM15.5 8.5l-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Know where every dollar goes</h3><p>Give every paycheck a job before the month spends it for you.</p></div></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Protect what you've already built</h3><p>Separate what must be protected from what can be spent, lent, or lost.</p></div></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Put every paper in its place</h3><p>Accounts, documents, passwords, and instructions where the right person can find them.</p></div></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.500-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Stop helping from guilt</h3><p>Help family with a clear limit, without emptying the house you worked to build.</p></div></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M6 10v10h12V10M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Leave your family a path, not a mess</h3><p>Pass down rules, order, and instructions, not confusion for your children to untangle.</p></div></li></ul>
 </div></section>
 
-<section class="alt lit"><div class="wrap"><div class="absolve">
-  <h2>If money still feels messy, it does not mean you failed your family.</h2>
-  <p>Most people were taught how to earn. Very few were taught how to protect, arrange, and pass on what they earn.</p>
-  <p><strong>That is what this book is for.</strong></p>
-</div></div></section>
-
-<section class="dark lit"><div class="wrap wide">
-  <h2 class="center">Protect. Arrange. Pass On.</h2>
-  <ol class="steps">
-    <li><i aria-hidden="true">1</i><h3>Protect</h3><p>Protect what you earn before life, bills, and old habits take it first.</p></li>
-    <li><i aria-hidden="true">2</i><h3>Arrange</h3><p>Give every dollar, account, paper, and rule a clear place.</p></li>
-    <li><i aria-hidden="true">3</i><h3>Pass On</h3><p>Leave security, dignity, and freedom behind, not confusion.</p></li>
+<section><div class="wrap">
+  <p class="eyebrow">❖ Start Where You Are</p>
+  <h2>Good Intentions Fade. <em>A House In Order Stays.</em></h2>
+  <p class="lead">Find the path that fits where you are tonight, and start there.</p>
+  <ol class="paths">
+    <li><i>I</i><div><h3>Start small · 21 Quiet Money Lessons · $19</h3><p>Watching every dollar this month? Start with the 21 lessons. Short enough to read in one quiet evening and use tomorrow morning.</p></div></li>
+    <li><i>II</i><div><h3>Take the main book · Earn. Protect. Pass On. · $27</h3><p>You worked hard and provided for everyone. This is the complete system to protect what you earn, arrange your house, and pass it down with dignity.</p></div></li>
+    <li><i>III</i><div><h3>Keep the whole shelf · The Ward Family Library · $67</h3><p>The main book, the 21 lessons, and the practical companions together, so every dollar, paper, and rule has its place.</p></div></li>
   </ol>
+  <a class="btn" href="#plans">Choose How I Start ↓</a>
 </div></section>
 
-<section class="lit"><div class="wrap">
-  <h2>When your house is in order</h2>
-  <ul class="checks">
-    <li>You know what you own and what you owe.</li>
-    <li>Your accounts have a job.</li>
-    <li>Your important papers are in one place.</li>
-    <li>Your family knows where to look.</li>
-    <li>You have simple rules to repeat every month.</li>
-    <li>You can teach the next generation before life teaches them the hard way.</li>
-  </ul>
-</div></section>
-
-<section class="dark lit"><div class="wrap wide">
-  <h2 class="center">Inside the book</h2>
-  <div class="parts">
-    <article><p class="no">Part I</p><h3>Protect</h3><p>Stop the leaks. Guard the income. Build the first wall.</p></article>
-    <article><p class="no">Part II</p><h3>Arrange</h3><p>Accounts, papers, bills, rules, and the house in order.</p></article>
-    <article><p class="no">Part III</p><h3>Pass On</h3><p>Conversations, instructions, letters, and legacy without a mess.</p></article>
+<section class="par"><div class="wrap pain-wrap">
+  <p class="eyebrow">❖ The Quiet Leak</p>
+  <h2>You Worked Hard For Every Dollar.</h2>
+  <p class="lead">So why does so little seem to stay?</p>
+  <div class="pain">
+    <div><h3>The Leak</h3><p>Subscriptions, fees, interest, and small habits taking money before the month even begins.</p></div>
+    <div><h3>The Papers</h3><p>Accounts, documents, and instructions scattered where nobody can find them when they are needed.</p></div>
+    <div><h3>The Family</h3><p>The people you love inheriting confusion instead of a clear path.</p></div>
   </div>
+  <p class="said">You did the hard part. You showed up, earned it, and provided for everyone. Money without order leaks away quietly: a little to fees, a little to guilt, a little to decisions you never knew you were making.</p>
+  <div class="box"><strong>You were never short on discipline.<br>You were just never handed the rules.</strong><p>The Ward Family Library puts those rules in order.</p></div>
 </div></section>
 
-<section class="alt lit"><div class="wrap">
-  <h2 class="center">A house in disorder vs. a house in order</h2>
-  <table>
-    <thead><tr><th scope="col">In disorder</th><th scope="col">In order</th></tr></thead>
-    <tbody>
-      <tr><td>Money comes in and disappears.</td><td>Every dollar has a place.</td></tr>
-      <tr><td>Papers are scattered.</td><td>Papers are easy to find.</td></tr>
-      <tr><td>Family guesses.</td><td>Rules are clear.</td></tr>
-      <tr><td>Every bill feels like a surprise.</td><td>The next generation receives a path, not a mess.</td></tr>
-    </tbody>
-  </table>
-</div></section>
-
-<section class="dark lit"><div class="wrap">
-  <div class="fit">
-    <div><h3>For you if</h3><p>you want order, calm, dignity, and a cleaner path for your family.</p></div>
-    <div><h3>Not for you if</h3><p>you want stock tips, fast money, or personal financial advice.</p></div>
+<section id="plans">
+  <div class="wrap">
+    <p class="eyebrow">❖ Choose Your Path</p>
+    <h2>Three Ways To Start. <em>Pick The One That Fits Tonight.</em></h2>
+    <p class="lead">Every path is an instant download and yours to keep.</p>
   </div>
-</div></section>
+  <div class="plans"><article class="plan " id="plan-I"><p class="tag">Start here</p><p class="num">I</p><p class="fmt">Digital eBook (PDF)</p><h3>21 Quiet Money Lessons</h3><p class="line">Best if you want to start small tonight.</p><p class="desc">21 short lessons to stop the quiet leaks, protect what you earn, and begin putting your house in order.</p>
+<div class="stage" role="img" aria-label="Cover preview: 21 Quiet Money Lessons"><div class="book alt"><span class="mark">◆</span><strong>21 Quiet<br>Money<br>Lessons</strong><em>Elias Ward</em></div></div><p class="keep">+ Instant access, yours to keep</p><p class="price"><b>$19</b></p>
+<button class="btn" data-name="21 Quiet Money Lessons" data-price="19" data-bumps="1">Start With The 21 Lessons · $19</button><ul class="checks"><li class="on"><span aria-hidden=true>✓</span><span>21 Quiet Money Lessons</span></li><li class="off"><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Earn. Protect. Pass On. — Main Book<span class=sr> (not included)</span></span></li><li class="off"><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>The Ward Family Library — Complete Shelf<span class=sr> (not included)</span></span></li></ul><p class="below"><a href="#plan-II">Beyond this path ↓ The main book and the complete shelf</a></p></article><article class="plan feat" id="plan-II"><p class="tag">Most chosen</p><p class="num">II</p><p class="fmt">Digital eBook (PDF)</p><h3>Earn. Protect. Pass On.</h3><p class="line">Best if you want the complete system.</p><p class="desc">Protect what you earn, arrange your house, and pass it down for generations, without earning more and without the hustle.</p>
+<div class="stage" role="img" aria-label="Cover preview: Earn. Protect. Pass On."><div class="book "><span class="mark">◆</span><strong>Earn.<br>Protect.<br>Pass On.</strong><em>Elias Ward</em></div></div><p class="keep">+ Instant access, yours to keep</p><p class="price"><s><span class="sr">Regular price </span>$47</s> <b>$27</b></p>
+<button class="btn" data-name="Earn. Protect. Pass On." data-price="27" data-bumps="1">Take The Main Book · $27</button><ul class="checks"><li class="on"><span aria-hidden=true>✓</span><span>Earn. Protect. Pass On.</span></li><li class="on"><span aria-hidden=true>✓</span><span>Protect. Arrange. Pass On. system</span></li><li class="off"><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>21 Quiet Money Lessons — Library Path<span class=sr> (not included)</span></span></li><li class="off"><svg class="lk" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>The Ward Family Library — Complete Shelf<span class=sr> (not included)</span></span></li></ul><p class="below">The complete shelf adds the lessons and practical companions. <a href="#plan-III">See The Ward Family Library ↓</a></p></article><article class="plan " id="plan-III"><p class="tag">Complete shelf</p><p class="num">III</p><p class="fmt">Digital eBooks (PDF)</p><h3>The Ward Family Library</h3><p class="line">Best if you want it all in one place.</p><p class="desc">The main book, the 21 quiet lessons, and the practical companions for putting every dollar, paper, and rule in its place.</p>
+<div class="stage" role="img" aria-label="Cover preview: The Ward Family Library"><div class="shelf"><div class="book alt s"><span class="mark">◆</span><strong>21 Quiet<br>Money<br>Lessons</strong><em>Elias Ward</em></div><div class="book s"><span class="mark">◆</span><strong>Earn.<br>Protect.<br>Pass On.</strong><em>Elias Ward</em></div><div class="book par s"><span class="mark">◆</span><strong>The House<br>in Order<br>List</strong><em>Elias Ward</em></div><div class="book br s"><span class="mark">◆</span><strong>Leave a<br>Path, Not<br>a Mess</strong><em>Elias Ward</em></div></div></div><p class="keep">+ Instant access, yours to keep</p><p class="price"><b>$67</b></p>
+<button class="btn" data-name="The Ward Family Library" data-price="67" data-bumps="0">Keep The Whole Shelf · $67</button><ul class="checks"><li class="on"><span aria-hidden=true>✓</span><span>Earn. Protect. Pass On.</span></li><li class="on"><span aria-hidden=true>✓</span><span>21 Quiet Money Lessons</span></li><li class="on"><span aria-hidden=true>✓</span><span>The House in Order List</span></li><li class="on"><span aria-hidden=true>✓</span><span>Leave a Path, Not a Mess</span></li></ul><p class="below">Everything above, together in one library.</p></article></div>
+  <div class="complete"><div>
+    <p class="tag" style="display:inline-block">Complete Edition</p>
+    <h3>Letters to the Next Generation</h3>
+    <p class="d">Letters, templates, a step-by-step plan, and printables to leave your family a clear path.</p>
+    <p class="price"><b>$97</b></p>
+    <button class="btn" data-name="Complete Edition: Letters to the Next Generation" data-price="97" data-bumps="0">Get The Complete Edition · $97</button>
+  </div></div>
+</section>
 
-<section id="editions" class="lit light"><div class="wrap wide">
-  <h2 class="center">Choose your edition</h2>
-  <div class="editions">
-    <article class="ed"><h3>21 Quiet Money Lessons</h3><p class="p">US$19</p><p class="d">Twenty-one short lessons wealthy families pass on. A calm first step.</p><button class="btn" data-ed="21 Quiet Money Lessons, US$19">Begin Here</button></article>
-    <article class="ed main"><h3>Earn. Protect. Pass On.</h3><p class="p">US$27</p><p class="was">Regular price <s>US$47</s></p><p class="d">The complete guide by Elias Ward: Protect. Arrange. Pass On.</p><button class="btn" data-ed="Earn. Protect. Pass On., US$27">Begin Here</button></article>
-    <article class="ed"><h3>The Ward Family Library</h3><p class="p">US$67</p><p class="d">The entry lessons, the complete guide, and both practical companions in one family library.</p><button class="btn" data-ed="The Ward Family Library, US$67">Begin Here</button></article>
-    <article class="ed"><h3>Complete Edition</h3><p class="p">US$97</p><p class="d">The Ward Family Library plus Letters to the Next Generation, letter templates, a simple plan, and printable pages.</p><button class="btn" data-ed="Complete Edition, US$97">Begin Here</button></article>
-  </div>
-  <div class="bumps">
-    <h3>Add at checkout</h3>
-    <ul>
-      <li><strong>The House in Order List, +US$15.</strong> Accounts, documents, beneficiaries, and what your family needs to find.</li>
-      <li><strong>Leave a Path, Not a Mess, +US$25.</strong> Instructions, conversations, and house rules for the next generation.</li>
-    </ul>
-  </div>
-</div></section>
-
-<section class="dark lit center"><div class="wrap">
+<section class="par guar"><div class="wrap">
   <div class="seal" aria-hidden="true"><b>30</b><span>days</span></div>
-  <h2>30-day guarantee</h2>
-  <p>Read it. Use the first pages. If it does not bring more order and calm to your house, ask for a refund within 30 days.</p>
+  <h2>30-day money-back guarantee</h2>
+  <p class="lead">Read it tonight. Start tomorrow morning. If it isn't for you, request a refund within 30 days.</p>
+  <p class="fine">Instant download · One-time payment</p>
 </div></section>
 
-<section class="alt lit center"><div class="wrap">
-  <div class="portrait" role="img" aria-label="Portrait of Elias Ward coming soon"><b aria-hidden="true">EW</b><span aria-hidden="true">Portrait to come</span></div>
-  <h2>About Elias Ward</h2>
-  <p>Elias Ward is the voice of the Ward house: calm, plain, and built around one rule — protect, arrange, pass on.</p>
-  <p class="disc">Elias Ward is a fictional guide created for this project. The lessons are educational and do not replace personal financial, legal, or tax advice.</p>
+<section class="guar"><div class="wrap">
+  <h2>What Happens After You Buy</h2>
+  <p class="lead">Open it tonight. Read the whole thing in one quiet evening. Tomorrow morning, put the first rule to work: stop one leak, give one dollar its place, and file one important paper where it belongs.</p>
+  <p class="who-not">Who this isn't for: if you want a get-rich-quick shortcut, this isn't it. This is the quiet work of putting your house in order and keeping it that way.</p>
 </div></section>
 
-<section class="dark lit"><div class="wrap">
-  <h2 class="center">Questions</h2>
-  <details><summary>Do I need to earn a lot?</summary><p>No. This starts with order, not income.</p></details>
-  <details><summary>Is this only for parents?</summary><p>No. It is for anyone who wants security and dignity to last for generations.</p></details>
-  <details><summary>Is this investing advice?</summary><p>No. This is education about order, protection, and family rules.</p></details>
-  <details><summary>How fast can I read it?</summary><p>In one evening. Start the same night.</p></details>
-  <details><summary>How do I receive it?</summary><p>Digital access after checkout.</p></details>
-  <details><summary>What if it is not for me?</summary><p>You are covered by the 30&#8209;day guarantee.</p></details>
+<section class="par"><div class="wrap">
+  <p class="eyebrow">❖ FAQ</p>
+  <h2>Before You Spend A Single Dollar.</h2>
+  <div class="faq"><details><summary>Which option is right for me?</summary><p>Watching every dollar? Start with 21 Quiet Money Lessons for $19. Want the complete system? Take Earn. Protect. Pass On. for $27. Want everything together? Keep The Ward Family Library for $67.</p></details><details><summary>Is it a physical book? How fast do I get it?</summary><p>It's 100% digital. Nothing is shipped. Your download appears after payment and arrives by email. Read on your phone, tablet, Kindle, or any PDF reader.</p></details><details><summary>What if it isn't for me?</summary><p>You're covered by a 30-day money-back guarantee. Read it, start tomorrow morning, and request a refund within 30 days if it isn't for you.</p></details><details><summary>I'm over 50. Is it too late?</summary><p>No. This was written for people who have already earned something worth protecting and want their house in order for the next generation.</p></details><details><summary>I don't have much saved. Will this still help?</summary><p>Yes. Start with what you have: stop the leaks, protect the next paycheck, and give every dollar its place before you try to build more.</p></details><details><summary>How is this different from a budgeting book?</summary><p>Budgeting tells you to spend less. This shows you how to protect what you earn, arrange your house, and pass it down with order.</p></details><details><summary>Do I need to read everything in order?</summary><p>No. Start with the main book, use the 21 lessons when you need a short reminder, and open the companions when you are ready to organize papers and family instructions.</p></details><details><summary>What's inside The House in Order List?</summary><p>A practical list of accounts, documents, instructions, and household details to put in one clear place.</p></details><details><summary>I already follow Elias Ward. What's new here?</summary><p>A video gives you one idea. The books give you the complete system, in order, with the lists and companions you can use tonight.</p></details></div>
 </div></section>
 
-<section class="dark lit close center"><div class="wrap">
+<section class="close"><div class="wrap">
   <h2>Teach the next generation before life teaches them the hard way.</h2>
-  <p>You do not need a bigger income first. You need a house in order.</p>
-  <a class="btn" href="#editions">Begin Here</a>
-  <p class="ps">P.S. Protect what you earn. Put your house in order. Pass it on with dignity.</p>
+  <p>Start tonight. Put your house in order tomorrow morning.</p>
+  <a class="btn" href="#plans">3 Ways To Start · from $19 →</a>
 </div></section>
-
 </main>
 
 <footer>
-  <span class="brand" translate="no">Elias Ward</span>
-  <p>Elias Ward is a fictional, AI-assisted character.</p>
-  <p>Educational content only. Not financial, legal, or tax advice.</p>
-  <p>© 2026 Elias Ward</p>
+  <p class="brand" translate="no">ELIAS WARD</p>
+  <p>Digital eBooks (PDF) · Instant download · 30-day guarantee</p>
+  <p>Elias Ward is an AI-crafted character. The writing and support behind this page are the work of a real human team.</p>
+  <p>Checkout · Privacy · Terms · Contact<br>[links coming soon]</p>
 </footer>
 
 <dialog aria-labelledby="dt">
+  <p class="flag">Checkout placeholder</p>
   <h3 id="dt">Checkout is not live yet</h3>
-  <p>This is a preview. Nothing can be bought.<br><strong id="sel"></strong></p>
+  <p class="sel" id="sel"></p>
+  <p class="fine">This is a preview. No payment is taken and nothing can be bought.</p>
+  <fieldset id="bumps"><legend>Optional additions</legend>
+    <label><input type="checkbox" value="15">The House in Order List — +$15</label>
+    <label><input type="checkbox" value="25">Leave a Path, Not a Mess — +$25</label>
+  </fieldset>
+  <p class="total" id="total" aria-live="polite"></p>
   <form method="dialog"><button class="btn">Close</button></form>
 </dialog>
+
 <script>
-/* falling particles: one canvas per section, painted under the content */
+/* fogos no carregamento, depois partículas caindo; canvas sempre atrás do conteúdo */
 (()=>{
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const list=[...document.querySelectorAll('.lit')].map(el=>{
-  const c=document.createElement('canvas');c.className='fx';c.setAttribute('aria-hidden','true');el.prepend(c);
-  return {el,c,x:c.getContext('2d'),dark:el.matches('.dark,.hero'),p:[],w:0,h:0,on:false};
-});
-const spawn=(s,y)=>{const d=Math.random();return{x:Math.random()*s.w,y,r:.6+d*1.8,v:10+d*28,a:.18+d*.55,f:Math.random()*6.3}};
-const size=s=>{
-  const w=s.el.clientWidth,h=s.el.clientHeight;if(w===s.w&&h===s.h)return;
-  const r=Math.min(devicePixelRatio||1,1.5);s.w=w;s.h=h;s.c.width=w*r;s.c.height=h*r;s.x.setTransform(r,0,0,r,0,0);
-  s.p=Array.from({length:Math.min(150,Math.round(w*h/7000))},()=>spawn(s,Math.random()*h));
-};
-const draw=(s,dt,t)=>{
-  s.x.clearRect(0,0,s.w,s.h);
-  for(const p of s.p){
-    p.y+=p.v*dt;p.x+=Math.sin(t+p.f)*6*dt;
-    if(p.y>s.h+4)Object.assign(p,spawn(s,-4));
-    s.x.globalAlpha=s.dark?p.a:p.a*.8;s.x.fillStyle=s.dark?'#F3DFA8':'#A8812C';
-    s.x.beginPath();s.x.arc(p.x,p.y,p.r,0,6.3);s.x.fill();
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const hero=document.querySelector('.hero'),c=document.getElementById('fx'),x=c.getContext('2d');
+let w=0,h=0,fall=[],sparks=[],visible=true,t=0,last=performance.now(),next=0;
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const flake=y=>({x:rnd(0,w),y,r:rnd(.6,1.7),v:rnd(9,24),a:rnd(.2,.6),f:rnd(0,6.3)});
+const size=()=>{const nw=hero.clientWidth,nh=hero.clientHeight;if(nw===w&&nh===h)return;w=nw;h=nh;const r=Math.min(devicePixelRatio||1,1.5);c.width=w*r;c.height=h*r;x.setTransform(r,0,0,r,0,0);fall=Array.from({length:Math.min(90,Math.round(w*h/7500))},()=>flake(rnd(0,h)))};
+const bursts=[[.05,.18,30],[.4,.82,44],[.8,.5,20]];
+const burst=(bx,by)=>{for(let i=0;i<34;i++){const a=i/34*6.283+rnd(-.08,.08),s=rnd(45,150);sparks.push({x:w*bx,y:by,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:rnd(.9,1.5),age:0})}};
+const dot=(px,py,r,a,col)=>{x.globalAlpha=a;x.fillStyle=col;x.beginPath();x.arc(px,py,r,0,6.3);x.fill()};
+const loop=now=>{
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(visible){
+    t+=dt;x.clearRect(0,0,w,h);
+    while(next<bursts.length&&t>=bursts[next][0]){burst(bursts[next][1],bursts[next][2]);next++}
+    sparks=sparks.filter(s=>(s.age+=dt)<s.life);
+    for(const s of sparks){const k=Math.pow(.12,dt);s.vx*=k;s.vy=s.vy*k+38*dt;s.x+=s.vx*dt;s.y+=s.vy*dt;const a=(1-s.age/s.life)*.85;
+      x.globalAlpha=a*.5;x.strokeStyle='#C9A24B';x.lineWidth=1;x.beginPath();x.moveTo(s.x,s.y);x.lineTo(s.x-s.vx*.09,s.y-s.vy*.09);x.stroke();dot(s.x,s.y,1.4,a,'#E8C97A')}
+    const fade=Math.min(1,Math.max(0,(t-1.2)/1.2));
+    if(fade)for(const p of fall){p.y+=p.v*dt;p.x+=Math.sin(t+p.f)*6*dt;if(p.y>h+4)Object.assign(p,flake(-4));dot(p.x,p.y,p.r,p.a*fade,'#E8C97A')}
   }
+  requestAnimationFrame(loop);
 };
-const ro=new ResizeObserver(e=>e.forEach(n=>{const s=list.find(v=>v.el===n.target);size(s);if(still)draw(s,0,0)}));
-const io=new IntersectionObserver(e=>e.forEach(n=>{list.find(v=>v.el===n.target).on=n.isIntersecting}));
-list.forEach(s=>{ro.observe(s.el);io.observe(s.el)});
-if(still)return;
-let last=performance.now();
-const loop=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;for(const s of list)if(s.on)draw(s,dt,now/1000);requestAnimationFrame(loop)};
+new ResizeObserver(size).observe(hero);size();
+new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(hero);
 requestAnimationFrame(loop);
 })();
-const d=document.querySelector('dialog');
-document.querySelectorAll('[data-ed]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('sel').textContent=b.dataset.ed;d.showModal()}));
+
+const dlg=document.querySelector('dialog'),bumps=document.getElementById('bumps'),boxes=[...bumps.querySelectorAll('input')];
+let base=0;
+const total=()=>document.getElementById('total').textContent='Preview total: $'+boxes.reduce((s,b)=>s+(b.checked&&!bumps.hidden?+b.value:0),base);
+document.querySelectorAll('button[data-name]').forEach(b=>b.addEventListener('click',()=>{
+  base=+b.dataset.price;document.getElementById('sel').textContent=b.dataset.name+' · $'+base;
+  bumps.hidden=b.dataset.bumps!=='1';boxes.forEach(i=>i.checked=false);total();dlg.showModal();
+}));
+boxes.forEach(i=>i.addEventListener('change',total));
 </script>
 </body>
 </html>
