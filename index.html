@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#05170E">
-<script>if('scrollRestoration' in history)history.scrollRestoration='manual';if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}</script>
+<meta name="theme-color" content="#030F09">
+<script>document.documentElement.classList.add('js-anim');if('scrollRestoration' in history)history.scrollRestoration='manual';if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}</script>
 <meta name="robots" content="noindex,nofollow">
 <title>Elias Ward · The Ward Family Library</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,11 +39,11 @@
   --top-font:'Manrope',Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:#04140C}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:#030F09}
 body{font:400 15px/1.75 var(--body);color:var(--sec-text);background:transparent;overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-#page-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 74% 52% at 50% 30%,#0E3621 0%,#082215 52%,#04140C 100%);overflow:hidden}
-#page-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(460px 460px at 50% 26%,rgba(20,86,52,.26) 0%,rgba(10,46,28,.12) 52%,transparent 75%),radial-gradient(440px 440px at 50% 30%,rgba(255,182,57,.06) 0%,rgba(255,182,57,0) 65%),radial-gradient(500px 500px at 50% 78%,rgba(14,62,38,.22) 0%,transparent 72%);animation:breathe 7s ease-in-out infinite alternate}
-#page-bg::after{content:"";position:absolute;top:4%;left:50%;margin-left:-260px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(22,88,54,.18),transparent 68%);filter:blur(64px);animation:sway 9s ease-in-out infinite alternate}
+#page-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 72% 50% at 50% 28%,#0B2C1B 0%,#061B11 52%,#030F09 100%);overflow:hidden}
+#page-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(450px 450px at 50% 26%,rgba(18,76,46,.24) 0%,rgba(8,38,22,.11) 52%,transparent 75%),radial-gradient(430px 430px at 50% 30%,rgba(255,182,57,.055) 0%,rgba(255,182,57,0) 65%),radial-gradient(480px 480px at 50% 78%,rgba(12,52,32,.20) 0%,transparent 72%);animation:breathe 7s ease-in-out infinite alternate}
+#page-bg::after{content:"";position:absolute;top:4%;left:50%;margin-left:-260px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(18,74,45,.16),transparent 68%);filter:blur(64px);animation:sway 9s ease-in-out infinite alternate}
 #page-fx{position:fixed;inset:0;width:100vw;height:100vh;z-index:1;pointer-events:none;display:block}
 main,footer{position:relative;z-index:2}
 h1,h2,h3{font-family:var(--head);color:var(--cream)}
@@ -64,13 +64,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 @keyframes sway{from{transform:translate3d(0,0,0)}to{transform:translate3d(32px,26px,0)}}
 #fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;height:54px;padding:0 20px;background:rgba(4,20,12,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;height:54px;padding:0 20px;background:rgba(3,15,9,.80);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
 .brand{font:600 16px/1 var(--head);letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:var(--gold-light)}
 .top .btn{width:auto;flex:none;height:32px;min-height:32px;padding:0 14px;font:700 10.5px/1 var(--top-font);letter-spacing:.13em;text-transform:uppercase;border-radius:5px;background:var(--gold);color:var(--bg-deep);box-shadow:none;transition:box-shadow 200ms ease,transform 200ms ease}
 .top .btn::after{display:none}
 .top .btn:hover,.top .btn:focus-visible{box-shadow:0 0 14px rgba(255,182,57,.42);transform:translateY(-1px)}
 
-.ticker{overflow:hidden;white-space:nowrap;height:36px;display:flex;align-items:center;background:rgba(5,24,15,.84);border-top:1px solid rgba(255,182,57,.32);border-bottom:1px solid rgba(255,182,57,.38);color:var(--gold-light);font:600 10.5px/1 var(--top-font);letter-spacing:.16em;text-transform:uppercase}
+.ticker{overflow:hidden;white-space:nowrap;height:36px;display:flex;align-items:center;background:rgba(4,19,11,.86);border-top:1px solid rgba(255,182,57,.32);border-bottom:1px solid rgba(255,182,57,.38);color:var(--gold-light);font:600 10.5px/1 var(--top-font);letter-spacing:.16em;text-transform:uppercase}
 .ticker>div{display:flex;width:max-content;animation:tick 55s linear infinite}
 .ticker span{display:flex;align-items:center}
 .ticker b{font-weight:600}
@@ -78,9 +78,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 @keyframes tick{to{transform:translateX(-50%)}}
 
 .hero-in{padding:0 12px;text-align:center}
-.who{margin:66px auto 0;font:700 10.5px/1.3 var(--top-font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-shadow:0 1px 8px var(--bg-deep)}
-.hero-white{margin:24px auto 0;max-width:none;font-family:var(--head);font-size:22.5px;font-weight:400;font-style:normal;line-height:1.28;letter-spacing:0;color:#fff}
-.hero-accent{margin:4px auto 0;max-width:none;font-family:var(--head);font-size:clamp(21px,6.6vw,26px);font-weight:400;font-style:italic;line-height:1.28;letter-spacing:0;color:var(--gold)}
+@keyframes heroIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.who{margin:66px auto 0;font:700 10.5px/1.3 var(--top-font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-shadow:0 1px 8px var(--bg-deep);animation:heroIn .65s cubic-bezier(.22,.61,.36,1) .05s both}
+.hero-white{margin:24px auto 0;max-width:none;font-family:var(--head);font-size:22.5px;font-weight:400;font-style:normal;line-height:1.28;letter-spacing:0;color:#fff;animation:heroIn .7s cubic-bezier(.22,.61,.36,1) .16s both}
+.hero-accent{margin:4px auto 0;max-width:none;font-family:var(--head);font-size:clamp(21px,6.6vw,26px);font-weight:400;font-style:italic;line-height:1.28;letter-spacing:0;color:var(--gold);animation:heroIn .75s cubic-bezier(.22,.61,.36,1) .28s both}
 .hero-gen-wrap{display:block;margin:-2px auto 0;width:min(300px,86vw);filter:drop-shadow(0 0 14px rgba(255,182,57,.36))}
 .hero-gen-svg{display:block;width:100%;height:auto;overflow:visible}
 .hero-gen-svg text{font-family:'Great Vibes',cursive;font-size:58px;font-weight:400;letter-spacing:.01em}
@@ -92,9 +93,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 @keyframes genInk{0%{opacity:0}100%{opacity:1}}
 @keyframes genSweep{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
 @keyframes genSign{0%{stroke-dashoffset:260;opacity:.9}100%{stroke-dashoffset:0;opacity:.85}}
-.hero-obj{margin:16px auto 0;max-width:none;font-family:var(--head);font-size:15.5px;font-weight:400;font-style:italic;line-height:1.5;color:#fff}
+.hero-obj{margin:16px auto 0;max-width:none;font-family:var(--head);font-size:15.5px;font-weight:400;font-style:italic;line-height:1.5;color:#fff;animation:heroIn .7s cubic-bezier(.22,.61,.36,1) .55s both}
 
-.proof-wrap{margin:26px auto 0;display:flex;justify-content:center}
+.proof-wrap{margin:26px auto 0;display:flex;justify-content:center;animation:heroIn .75s cubic-bezier(.22,.61,.36,1) .72s both}
 .proof-pill{display:inline-flex;align-items:center;gap:12px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,182,57,.28);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);box-shadow:none;max-width:100%}
 .proof-faces{display:flex;align-items:center;flex:none}
 .proof-faces img{width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #0E3121;margin-left:-8px;display:block;background:#0E3121}
@@ -104,7 +105,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .proof-text{font-size:12.5px;line-height:1.3;color:var(--cream);font-weight:500}
 .proof-text span{display:block;font-size:11.5px;color:rgba(247,243,234,.84);font-weight:400}
 
-.photo{width:min(100%,420px);aspect-ratio:1/1;margin:24px auto 0;position:relative;border-radius:18px;border:1px solid var(--border-gold);background:linear-gradient(160deg,rgba(255,182,57,.10) 0%,rgba(15,30,25,.75) 45%,rgba(5,15,10,.92) 100%);box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 40px rgba(255,182,57,.10);display:grid;place-items:center;text-align:center;color:var(--gold-light);overflow:hidden}
+.photo{width:min(100%,420px);aspect-ratio:1/1;margin:24px auto 0;position:relative;border-radius:18px;border:1px solid var(--border-gold);background:linear-gradient(160deg,rgba(255,182,57,.10) 0%,rgba(15,30,25,.75) 45%,rgba(5,15,10,.92) 100%);box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 40px rgba(255,182,57,.10);display:grid;place-items:center;text-align:center;color:var(--gold-light);overflow:hidden;animation:heroIn .8s cubic-bezier(.22,.61,.36,1) .86s both}
 .photo::before{content:"";position:absolute;inset:12px;border:1px solid rgba(255,182,57,.3);border-radius:10px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
 .photo b{display:block;font:500 64px/1 var(--name);letter-spacing:.08em;color:var(--gold-light)}
@@ -135,7 +136,12 @@ h2 em{display:block;font-style:normal;color:var(--gold)}
 .sec-changes{padding:56px 22px 50px}
 .changes-head{text-align:center}
 .changes-l1{display:block;font-family:var(--top-font);font-size:clamp(17.5px,4.65vw,19.5px);font-weight:600;line-height:1.15;letter-spacing:-.01em;color:var(--cream);white-space:nowrap}
-.changes-l2{display:block;margin-top:8px;font-family:var(--head);font-size:clamp(24px,6.8vw,27.5px);font-weight:800;line-height:1.12;letter-spacing:-.01em;white-space:nowrap;background:linear-gradient(135deg,#FFE299 0%,#FFB639 58%,#E59A24 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.changes-l2{display:inline-block;margin-top:8px;font-family:var(--head);font-size:clamp(25px,7.2vw,29.5px);font-weight:400;font-style:italic;line-height:1.16;letter-spacing:0;white-space:nowrap;color:var(--gold);padding:0 4px}
+.js-anim .changes-l2{opacity:0;clip-path:inset(0 100% 0 0);transition:clip-path 1.15s cubic-bezier(.22,.61,.36,1) .12s,opacity .75s ease-out .12s}
+.js-anim .changes-head.in-view .changes-l2{opacity:1;clip-path:inset(0 0 0 0)}
+.js-anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
+.js-anim .rv.in-view{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion:reduce){.js-anim .rv,.js-anim .changes-l2{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
 .benefits{list-style:none;margin-top:36px;text-align:left}
 .benefits li{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start;padding:18px 0;background:transparent;border:0;box-shadow:none}
 .benefits li+li{border-top:1px solid rgba(255,182,57,.14)}
@@ -144,24 +150,27 @@ h2 em{display:block;font-style:normal;color:var(--gold)}
 .benefits h3{font-family:var(--head);font-size:17.5px;font-weight:700;line-height:1.25;color:var(--cream)}
 .benefits p{margin-top:6px;font-family:var(--top-font);font-size:14.5px;font-weight:400;line-height:1.52;color:rgba(247,243,234,.80)}
 
-/* SEÇÃO 2 — COMPARAÇÃO LIVRO X BIBLIOTECA */
+/* SEÇÃO 2 — COMPARAÇÃO LIVRO X BIBLIOTECA (estilo Thomas Bennett) */
 .sec-compare{padding:54px 22px 50px}
 .compare-eyebrow{text-align:center;font:700 11px/1.3 var(--top-font);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light)}
 .compare-head{margin-top:15px;text-align:center;font-family:var(--head);font-size:clamp(29px,8vw,33px);font-weight:800;line-height:1.12;letter-spacing:-.01em}
 .compare-head .l1{display:block;color:var(--cream)}
 .compare-head .l2{display:block;margin-top:3px;color:var(--gold)}
-.compare-panels{margin-top:34px;display:grid;grid-template-columns:1fr;gap:19px}
-.c-panel{padding:24px 22px;border-radius:19px;background:rgba(10,42,26,.44);border:1px solid rgba(255,182,57,.22);text-align:left;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
-.c-panel.featured{border-color:rgba(255,182,57,.54);background:rgba(13,52,32,.52);box-shadow:0 0 28px rgba(255,182,57,.11)}
-.c-badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--gold);color:#072115;font:800 10px/1 var(--top-font);letter-spacing:.14em;text-transform:uppercase}
+.compare-panels{margin-top:34px;display:grid;grid-template-columns:1fr;gap:20px}
+.c-panel{padding:24px 20px;border-radius:19px;background:rgba(4,20,12,.56);border:1px solid rgba(1,8,4,.92);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);text-align:left;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.c-panel.featured{border:1px solid rgba(255,182,57,.58);background:rgba(10,40,25,.52);box-shadow:0 0 28px rgba(255,182,57,.13),inset 0 0 0 1px rgba(255,182,57,.12)}
+.c-badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--gold);color:#030F09;font:800 10px/1 var(--top-font);letter-spacing:.14em;text-transform:uppercase}
 .c-kicker{font:700 10.5px/1.3 var(--top-font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-light)}
 .c-panel.featured .c-kicker{margin-top:15px}
 .c-panel h3{margin-top:9px;font-family:var(--head);font-size:25px;font-weight:700;line-height:1.18;color:var(--cream)}
-.c-sub{margin-top:7px;font-family:var(--top-font);font-size:14.5px;font-weight:400;line-height:1.5;color:rgba(247,243,234,.80)}
-.c-list{list-style:none;margin-top:21px;display:grid;gap:16px}
-.c-list li{display:grid;grid-template-columns:14px 1fr;gap:10px;align-items:start;font-family:var(--top-font);font-size:14.5px;font-weight:400;line-height:1.48;color:rgba(247,243,234,.78)}
-.c-list .dm{color:var(--gold);font-size:10px;line-height:1.9;text-align:center}
-.c-list strong{color:var(--cream);font-weight:700;font-size:15.5px}
+.c-sub{margin-top:7px;font-family:var(--top-font);font-size:14.5px;font-weight:400;line-height:1.5;color:rgba(247,243,234,.78);padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.09)}
+.c-panel.featured .c-sub{border-bottom-color:rgba(255,182,57,.22)}
+.c-list{list-style:none;margin-top:4px;display:block}
+.c-list li{display:grid;grid-template-columns:20px 1fr;gap:11px;align-items:start;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.09);font-family:var(--top-font);font-size:14.5px;font-weight:400;line-height:1.5;color:rgba(247,243,234,.82)}
+.c-panel.featured .c-list li{border-bottom-color:rgba(255,182,57,.18)}
+.c-list li:last-child{border-bottom:0;padding-bottom:2px}
+.c-list .c-seal{width:19px;height:19px;margin-top:2px;color:var(--gold);display:block;flex:none}
+.c-list strong{color:var(--gold);font-weight:700;font-size:15px}
 
 /* SEÇÃO 3 — TRÊS PONTOS DO PÚBLICO */
 .sec-points{padding:56px 22px 52px}
@@ -353,10 +362,10 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
       <h3>The foundation</h3>
       <p class="c-sub">The first lessons to protect what you earn.</p>
       <ul class="c-list">
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>Protect First:</strong> learn what to guard before you try to grow.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>The Paycheck Path:</strong> give every dollar a place before the month begins.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>Calm Under Pressure:</strong> slow down the decisions that cost the most.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>A Path For Generations:</strong> leave direction, not confusion, for the people you love.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".75"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Protect First:</strong> learn what to guard before you try to grow.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".75"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>The Paycheck Path:</strong> give every dollar a place before the month begins.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".75"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Calm Under Pressure:</strong> slow down the decisions that cost the most.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".75"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>A Path For Generations:</strong> leave direction, not confusion, for the people you love.</span></li>
       </ul>
     </article>
     <article class="c-panel featured">
@@ -365,12 +374,12 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
       <h3>The complete path</h3>
       <p class="c-sub">Everything in the book, plus the lists, letters and steps that put it into practice.</p>
       <ul class="c-list">
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>The House In Order List:</strong> learn exactly what to gather, name and keep in one place.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>Leave A Path, Not A Mess:</strong> clear steps your family can follow without guessing.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>Letters To The Next Generation:</strong> words, lessons and money scripts worth handing down.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>Key Papers, Found Fast:</strong> organize the documents your family may need on a hard day.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>Protect What You Built:</strong> separate and guard what took years to earn.</span></li>
-        <li><span class="dm" aria-hidden="true">◆</span><span><strong>The Quiet Review:</strong> a simple rhythm to check the path and keep it clear.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".9"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>The House In Order List:</strong> learn exactly what to gather, name and keep in one place.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".9"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Leave A Path, Not A Mess:</strong> clear steps your family can follow without guessing.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".9"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Letters To The Next Generation:</strong> words, lessons and money scripts worth handing down.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".9"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Key Papers, Found Fast:</strong> organize the documents your family may need on a hard day.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".9"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Protect What You Built:</strong> separate and guard what took years to earn.</span></li>
+        <li><svg class="c-seal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" opacity=".9"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>The Quiet Review:</strong> a simple rhythm to check the path and keep it clear.</span></li>
       </ul>
     </article>
   </div>
@@ -530,6 +539,35 @@ const loop=now=>{
 new ResizeObserver(size).observe(hero);size();
 new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(hero);
 requestAnimationFrame(loop);
+})();
+
+/* scroll reveal fluido em toda a página + fade esquerda->direita em The Ward Family Library */
+(()=>{
+const els=[...document.querySelectorAll('#library .wrap > *,.changes-head,.benefits li,.compare-eyebrow,.compare-head,.c-panel,.c-list li,.points-head,.points-sub,.points-list li,.points-close,.plans-head,.plans-sub,.plan,.complete,.guar .wrap > *,.faq,.close .wrap > *')];
+els.forEach(el=>{
+  if(!el.matches('.changes-head'))el.classList.add('rv');
+  if(el.matches('.benefits li,.c-list li,.points-list li')){
+    const idx=[...el.parentElement.children].indexOf(el);
+    el.style.transitionDelay=(Math.min(idx,5)*75)+'ms';
+  }
+});
+const check=()=>{
+  const vh=innerHeight||800;
+  for(const el of els){
+    if(el.classList.contains('in-view'))continue;
+    const r=el.getBoundingClientRect();
+    if(r.top<vh*0.95)el.classList.add('in-view');
+  }
+};
+if(!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('in-view'));return}
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){en.target.classList.add('in-view');io.unobserve(en.target)}
+  });
+},{threshold:.05,rootMargin:'0px 0px -2% 0px'});
+els.forEach(el=>io.observe(el));
+addEventListener('scroll',check,{passive:true});
+setTimeout(check,250);
 })();
 
 const dlg=document.querySelector('dialog'),bumps=document.getElementById('bumps'),boxes=[...bumps.querySelectorAll('input')];
