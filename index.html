@@ -57,18 +57,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 @keyframes breathe{from{opacity:.85}to{opacity:1}}
 @keyframes sway{from{transform:translate3d(0,0,0)}to{transform:translate3d(28px,24px,0)}}
 #fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:54px;padding:11px var(--rail);background:rgba(5,15,10,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
-.brand{font:500 13.5px/1 var(--name);letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;color:var(--gold-light)}
-.top .btn{width:auto;flex:none;min-height:28px;padding:0 11px;font-size:8.5px;letter-spacing:.14em;border-radius:3px;background:var(--cta-grad);color:var(--cta-ink);box-shadow:none}
-.ticker{overflow:hidden;white-space:nowrap;background:rgba(8,30,19,.52);border-top:1px solid rgba(255,182,57,.12);border-bottom:1px solid rgba(255,182,57,.48);color:var(--gold-light);font:600 9.5px/1 var(--body);letter-spacing:.2em}
-.ticker>div{display:flex;width:max-content;animation:tick 60s linear infinite}
-.ticker span{display:flex;padding:11px 0}
-.ticker b{font-weight:600}
-.ticker i{font-style:normal;font-size:8px;color:var(--gold);padding:0 22px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:56px;padding:11px var(--rail);background:rgba(5,15,10,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
+.brand{font:600 19.5px/1 var(--name);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;color:var(--gold-light)}
+.top .btn{width:auto;flex:none;min-height:30px;padding:0 13px;font-size:10.5px;letter-spacing:.12em;border-radius:3px;background:var(--cta-grad);color:var(--cta-ink);box-shadow:none}
+.ticker{overflow:hidden;white-space:nowrap;background:rgba(8,30,19,.52);border-top:1px solid rgba(255,182,57,.12);border-bottom:1px solid rgba(255,182,57,.48);color:var(--gold-light);font:600 8.5px/1 var(--body);letter-spacing:.22em}
+.ticker>div{display:flex;align-items:center;width:max-content;animation:tick 60s linear infinite}
+.ticker span{display:flex;align-items:center;padding:13px 0}
+.ticker b{font-weight:600;line-height:1}
+.ticker i{font-style:normal;font-size:7px;line-height:1;color:var(--gold);padding:0 22px}
 @keyframes tick{to{transform:translateX(-50%)}}
 .who{text-align:center;text-shadow:0 1px 8px var(--bg-deep);text-transform:uppercase;font:700 11px/1.6 var(--body);letter-spacing:.16em;color:var(--gold-light);width:100%;max-width:none;margin:0 auto;padding:34px var(--rail) 0}
 .hero h1{font-family:var(--name);text-align:center;font-weight:600;font-size:28.5px;line-height:1.18;letter-spacing:.005em;width:100%;max-width:none;margin:20px auto 0;padding:0 var(--rail);color:var(--cream)}
-.hero h1 .hl{display:block;color:var(--gold);font-style:italic;font-weight:600;margin-bottom:4px}
+.hero h1 .hl{display:block;font-size:32px;line-height:1.15;color:var(--gold);font-style:italic;font-weight:600;margin-bottom:8px;text-wrap:balance}
 .hero h1 .sub{display:block}
 .after{text-align:center;font:500 15.5px/1.52 var(--body);color:var(--gold-pale);width:100%;max-width:none;margin:22px auto 0;padding:0 var(--rail)}
 .proof{display:flex;align-items:center;justify-content:center;gap:11px;width:calc(100% - 2 * var(--rail));max-width:420px;margin:20px auto 0;padding:7px 14px 7px 11px;border:1px solid rgba(255,182,57,.42);border-radius:999px;background:rgba(5,15,10,.62);box-shadow:0 10px 26px rgba(0,0,0,.32),0 0 24px rgba(255,182,57,.07)}
@@ -205,12 +205,13 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
 #bumps input{width:18px;height:18px;accent-color:var(--gold);flex:none}
 .total{margin:14px 0;font:700 18px/1.4 var(--head);color:var(--gold)}
 
-@media (max-width:359px){:root{--rail:16px}.ticker{font-size:8.5px}.brand{font-size:12px;letter-spacing:.18em}.top{min-height:48px}.top .btn{font-size:8px;padding:0 9px;min-height:26px}.hero h1{font-size:25px}.who{font-size:9.5px;letter-spacing:.14em;padding-top:28px}.after{font-size:13.5px}.proof{gap:8px;padding:7px 11px 7px 9px}.faces span{width:23px;height:23px;margin-left:-6px}.faces svg{width:13px;height:13px}.proof .stars{font-size:10px;letter-spacing:1.5px}.proof .count{font-size:9.5px}.stats b{font-size:15px}.book.s{padding-inline:5px 1px}.book.s strong{font-size:8.5px}.plan{padding-inline:16px}}
+@media (max-width:359px){:root{--rail:16px}.ticker{font-size:7.5px}.brand{font-size:16px;letter-spacing:.16em}.top{min-height:50px}.top .btn{font-size:9px;padding:0 10px;min-height:28px}.hero h1{font-size:25px}.hero h1 .hl{font-size:27px}.who{font-size:9.5px;letter-spacing:.14em;padding-top:28px}.after{font-size:13.5px}.proof{gap:8px;padding:7px 11px 7px 9px}.faces span{width:23px;height:23px;margin-left:-6px}.faces svg{width:13px;height:13px}.proof .stars{font-size:10px;letter-spacing:1.5px}.proof .count{font-size:9.5px}.stats b{font-size:15px}.book.s{padding-inline:5px 1px}.book.s strong{font-size:8.5px}.plan{padding-inline:16px}}
 @media (min-width:820px){
  body{font-size:16px}
- .ticker{font-size:10.5px}.top{min-height:58px;padding-inline:max(24px,calc(50% - 510px))}.brand{font-size:17px}.top .btn{min-height:34px;padding:0 14px;font-size:10px}
+ .ticker{font-size:9.5px}.top{min-height:60px;padding-inline:max(24px,calc(50% - 510px))}.brand{font-size:24px}.top .btn{min-height:36px;padding:0 16px;font-size:11.5px}
  .who{font-size:12px;max-width:720px;padding-top:44px}
  .hero h1{font-size:48px;max-width:800px;margin-top:24px}
+ .hero h1 .hl{font-size:52px}
  .after{font-size:18px;max-width:680px;margin-top:24px}
  .proof{width:max-content;max-width:460px;padding:9px 20px 9px 14px;gap:13px;margin-top:22px}
  .proof .count{font-size:12px}
