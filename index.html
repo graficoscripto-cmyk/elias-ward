@@ -57,26 +57,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 @keyframes breathe{from{opacity:.85}to{opacity:1}}
 @keyframes sway{from{transform:translate3d(0,0,0)}to{transform:translate3d(28px,24px,0)}}
 #fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;padding:7px 16px;background:rgba(5,15,10,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
-.brand{font:600 17px/1.1 var(--name);letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;color:var(--cream)}
-.top .btn{width:auto;flex:none;min-height:32px;padding:0 12px;font-size:9.5px;letter-spacing:.12em;border-radius:5px;background:var(--gold);color:var(--bg-deep);box-shadow:none}
-.ticker{overflow:hidden;white-space:nowrap;background:transparent;border-top:0;border-bottom:1px solid rgba(255,182,57,.45);color:var(--gold-light);font:600 10px/1 var(--body);letter-spacing:.22em}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:60px;padding:10px 16px;background:rgba(5,15,10,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:0}
+.brand{font:600 23px/1.1 var(--name);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;color:var(--cream)}
+.top .btn{width:auto;flex:none;min-height:40px;padding:0 14px;font-size:10.5px;letter-spacing:.12em;border-radius:5px;background:var(--gold);color:var(--bg-deep);box-shadow:none}
+.ticker{overflow:hidden;white-space:nowrap;background:transparent;border-top:0;border-bottom:0;color:var(--gold-light);font:600 10px/1 var(--body);letter-spacing:.22em}
 .ticker>div{display:flex;width:max-content;animation:tick 60s linear infinite}
-.ticker span{display:flex;padding:11px 0}
+.ticker span{display:flex;padding:14px 0}
 .ticker b{font-weight:600}
 .ticker i{font-style:normal;font-size:8px;color:var(--gold);padding:0 22px}
 @keyframes tick{to{transform:translateX(-50%)}}
-.who{text-align:center;text-shadow:0 1px 8px var(--bg-deep);text-transform:uppercase;font:700 11px/1.7 var(--body);letter-spacing:.2em;color:var(--gold-light);max-width:740px;margin:0 auto;padding:30px 18px 0}
-h1{text-align:center;font-family:var(--body);font-weight:700;font-size:23px;line-height:1.28;letter-spacing:-.01em;max-width:350px;margin:18px auto 0;padding:0 18px;color:var(--cream)}
-h1 .hl{color:var(--gold)}
-h1 .obj{display:block;margin-top:10px;font-size:.86em;font-weight:600;color:var(--cream)}
+.who{text-align:center;text-shadow:0 1px 8px var(--bg-deep);text-transform:uppercase;font:700 11px/1.7 var(--body);letter-spacing:.2em;color:var(--gold-light);max-width:740px;margin:0 auto;padding:26px 14px 0}
+h1{text-align:center;font-weight:700;font-size:26px;line-height:1.22;max-width:760px;margin:14px auto 0;padding:0 14px;color:var(--cream)}
 h1 span{display:block}
-.after{text-align:center;font:500 16px/1.55 var(--body);color:var(--gold-pale);max-width:340px;margin:20px auto 0;padding:14px 16px;background:rgba(5,15,10,.45);border:1px solid rgba(255,182,57,.22);border-radius:12px}
+.after{text-align:center;font:500 14.5px/1.55 var(--body);color:var(--gold-pale);max-width:680px;margin:14px auto 0;padding:0 14px}
 .meta{text-align:center;font:400 11px/1.6 var(--body);color:var(--soft);max-width:680px;margin:0 auto;padding:12px 14px 0;letter-spacing:.02em}
-.proofbar{display:flex;align-items:center;justify-content:center;gap:12px;max-width:350px;margin:18px auto 0;padding:12px 16px;background:rgba(5,15,10,.5);border:1px solid rgba(255,182,57,.25);border-radius:999px}
-.faces{display:flex;flex:none}.faces i{width:30px;height:30px;border-radius:50%;border:2px solid #07180F;margin-left:-8px;display:grid;place-items:center;font:700 10px/1 var(--body);font-style:normal;color:#1A0A00}.faces i:first-child{margin-left:0}
-.proofbar .stars{color:var(--gold);font-size:13px;letter-spacing:.18em;line-height:1.2;text-align:left}
-.proofbar .ptxt{font:500 11.5px/1.45 var(--body);color:var(--cream);text-align:left}
 .photo{width:min(100% - 28px,420px);aspect-ratio:1/1;margin:18px auto 0;position:relative;border-radius:18px;border:1px solid var(--border-gold);background:linear-gradient(160deg,rgba(255,182,57,.10) 0%,rgba(15,30,25,.75) 45%,rgba(5,15,10,.92) 100%);box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 40px rgba(255,182,57,.10);display:grid;place-items:center;text-align:center;color:var(--gold-light);overflow:hidden}
 .photo::before{content:"";position:absolute;inset:12px;border:1px solid rgba(255,182,57,.3);border-radius:10px}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
@@ -200,9 +194,9 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
 @media (max-width:359px){.ticker{font-size:9px}.brand{font-size:17px;letter-spacing:.14em}.top{padding-inline:12px}.top .btn{font-size:9px;padding:0 9px}h1{font-size:23px}.who{font-size:10px;letter-spacing:.15em;padding-inline:12px}.after{font-size:13.5px;padding-inline:12px}.meta{font-size:10px}.stats b{font-size:15px}.book.s{padding-inline:5px 1px}.book.s strong{font-size:8.5px}.plan{padding-inline:16px}}
 @media (min-width:820px){
  body{font-size:16px}
- .ticker{font-size:11px}.top{padding-inline:max(24px,calc(50% - 510px))}.brand{font-size:21px}
+ .ticker{font-size:11px}.top{padding-inline:max(24px,calc(50% - 510px))}.brand{font-size:28px}
  .who{font-size:12.5px;max-width:700px;padding-top:24px}
- h1{font-size:36px;max-width:640px;margin-top:22px}
+ h1{font-size:42px;margin-top:20px}
  .after{font-size:18px;max-width:700px}.meta{font-size:13px}
  .photo{width:460px}
  h2{font-size:36px}
@@ -222,9 +216,8 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
   <div class="top"><span class="brand" translate="no">Elias Ward</span><a class="btn" href="#plans">Begin Here</a></div>
   <div class="ticker"><div><span><b>READ IN ONE EVENING</b><i>◆</i><b>START TONIGHT</b><i>◆</i><b>INSTANT DOWNLOAD</b><i>◆</i><b>30-DAY GUARANTEE</b><i>◆</i><b>NO HUSTLE</b><i>◆</i><b>NO NOISE</b><i>◆</i></span><span aria-hidden="true"><b>READ IN ONE EVENING</b><i>◆</i><b>START TONIGHT</b><i>◆</i><b>INSTANT DOWNLOAD</b><i>◆</i><b>30-DAY GUARANTEE</b><i>◆</i><b>NO HUSTLE</b><i>◆</i><b>NO NOISE</b><i>◆</i></span></div></div>
   <p class="who">For anyone who provided for everyone and still feels behind.</p>
-  <h1><span>Protect what you earn. Put your <span class="hl">house in order</span>. Pass it down...</span><span class="obj">Without earning more, without the hustle... Even if nobody taught you the rules.</span></h1>
+  <h1><span>Protect what you earn. Put your house in order. Pass it down...</span> <span>Without earning more, without the hustle...</span> <span>Even if nobody taught you the rules.</span></h1>
   <p class="after">You can read the whole thing in one quiet evening and start tomorrow in the morning.</p>
-  <div class="proofbar" aria-label="Reader proof placeholder, no rating numbers yet"><span class="faces" aria-hidden="true"><i style="background:#E8CFA0">M</i><i style="background:#C6C6D0">R</i><i style="background:#F2CE7A">J</i><i style="background:#ADADC0">S</i><i style="background:#FFD98A">D</i></span><span><span class="stars" aria-hidden="true">★★★★★</span><br><span class="ptxt">Readers putting their<br>house in order</span></span></div>
   <p class="meta">Digital book · Instant download · 30-day guarantee</p>
   <div class="photo" role="img" aria-label="Portrait of Elias Ward coming soon"><div aria-hidden="true"><b>EW</b><span>Portrait coming soon</span></div></div>
 </div>
