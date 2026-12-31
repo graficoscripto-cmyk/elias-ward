@@ -184,7 +184,6 @@ dialog .sel{margin:8px 0;font-weight:600}
  .complete{max-width:620px}
  .close .btn{max-width:380px;margin:0 auto}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.ticker>div{width:auto}.ticker span{flex-wrap:wrap;justify-content:center;white-space:normal;padding:10px 12px;line-height:1.9}.ticker i{padding:0 8px}.ticker span+span{display:none}}
 </style>
 </head>
 <body>
@@ -315,7 +314,6 @@ dialog .sel{margin:8px 0;font-weight:600}
 <script>
 /* dois fogos (esquerda e direita) e depois partículas caindo; canvas sempre atrás do conteúdo */
 (()=>{
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 const hero=document.querySelector('.hero'),c=document.getElementById('fx'),x=c.getContext('2d');
 let w=0,h=0,fall=[],sparks=[],visible=true,t=0,last=performance.now();
 const rnd=(a,b)=>a+Math.random()*(b-a);
