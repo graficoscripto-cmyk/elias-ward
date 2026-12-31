@@ -39,7 +39,9 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg-deep)}
-body{font:400 15px/1.75 var(--body);color:var(--sec-text);background:var(--bg-deep);overflow-x:hidden}
+body{font:400 15px/1.75 var(--body);color:var(--sec-text);background:var(--bg-deep);overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+#page-fx{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none;display:block}
+main,footer{position:relative;z-index:1}
 h1,h2,h3{font-family:var(--head);color:var(--cream)}
 p{text-wrap:pretty}
 a{color:inherit}
@@ -73,10 +75,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 @keyframes tick{to{transform:translateX(-50%)}}
 
 .hero-in{padding:0 12px;text-align:center}
-.who{margin:54px auto 0;font:700 9.5px/1.3 var(--top-font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-shadow:0 1px 8px var(--bg-deep)}
-.hero-white{margin:24px auto 0;max-width:none;font-family:var(--head);font-size:22.5px;font-weight:500;font-style:normal;line-height:1.25;letter-spacing:0;color:var(--cream)}
-.hero-accent{margin:6px auto 0;max-width:none;font-family:var(--head);font-size:26px;font-weight:500;font-style:italic;line-height:1.26;letter-spacing:0;color:var(--gold)}
-.hero-obj{margin:18px auto 0;max-width:none;font-family:var(--head);font-size:15.5px;font-weight:400;font-style:italic;line-height:1.5;color:rgba(247,243,234,.86)}
+.who{margin:54px auto 0;font:700 10.5px/1.3 var(--top-font);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-shadow:0 1px 8px var(--bg-deep)}
+.hero-white{margin:24px auto 0;max-width:none;font-family:var(--head);font-size:22.5px;font-weight:400;font-style:normal;line-height:1.28;letter-spacing:0;color:#fff}
+.hero-accent{margin:4px auto 0;max-width:none;font-family:var(--head);font-size:26px;font-weight:400;font-style:italic;line-height:1.28;letter-spacing:0;color:var(--gold)}
+.hero-obj{margin:16px auto 0;max-width:none;font-family:var(--head);font-size:15.5px;font-weight:400;font-style:italic;line-height:1.5;color:#fff}
 
 .proof-wrap{margin:26px auto 0;display:flex;justify-content:center}
 .proof-pill{display:inline-flex;align-items:center;gap:12px;padding:8px 16px;border-radius:999px;background:rgba(18,56,42,.52);border:1px solid rgba(255,182,57,.34);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);max-width:100%}
@@ -95,8 +97,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .photo span{display:block;margin-top:10px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--link-gold)}
 
 /* READING SECTIONS */
-section{padding:56px 0;scroll-margin-top:0;background:var(--bg-deep)}
-.par{background:var(--bg-sec)}
+section{padding:56px 0;scroll-margin-top:0;background:rgba(5,15,10,.48)}
+.par{background:rgba(7,24,15,.54)}
 .intro{text-align:center;padding-top:40px}
 .ident{font:700 11px/1.9 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .intro .text{margin-top:14px;color:var(--sec-text)}
@@ -190,10 +192,10 @@ summary::after{content:"+";font-size:22px;color:var(--gold)}
 details[open] summary::after{content:"−"}
 details p{padding-bottom:16px;font-size:13.5px;color:var(--sec-text)}
 
-.close{background:linear-gradient(180deg,#07180F 0%,#12382A 60%,#050F0A 100%);color:var(--cream);text-align:center;padding:60px 0;border-top:1px solid var(--border-gold-soft)}
+.close{background:linear-gradient(180deg,rgba(7,24,15,.62) 0%,rgba(18,56,42,.58) 60%,rgba(5,15,10,.72) 100%);color:var(--cream);text-align:center;padding:60px 0;border-top:1px solid var(--border-gold-soft)}
 .close h2{margin-top:0}
 .close p{margin:18px 0 26px;color:var(--gold-light)}
-footer{background:var(--bg-deep);color:var(--sec-text);text-align:center;font-size:12px;line-height:1.8;padding:38px 24px calc(38px + env(safe-area-inset-bottom));border-top:1px solid #1A1A14}
+footer{background:rgba(5,15,10,.74);color:var(--sec-text);text-align:center;font-size:12px;line-height:1.8;padding:38px 24px calc(38px + env(safe-area-inset-bottom));border-top:1px solid #1A1A14}
 footer .brand{margin-bottom:16px;font-size:19px;color:var(--gold)}
 footer p{max-width:520px;margin:10px auto 0;color:var(--soft)}
 
@@ -227,6 +229,7 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
 </style>
 </head>
 <body>
+<canvas id="page-fx" aria-hidden="true"></canvas>
 <main>
 <div class="hero">
   <canvas id="fx" aria-hidden="true"></canvas>
@@ -234,8 +237,8 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
   <div class="ticker"><div><span><b>READ IN ONE EVENING</b><i>◆</i><b>START TONIGHT</b><i>◆</i><b>INSTANT DOWNLOAD</b><i>◆</i><b>30-DAY GUARANTEE</b><i>◆</i><b>NO HUSTLE</b><i>◆</i><b>NO NOISE</b><i>◆</i></span><span aria-hidden="true"><b>READ IN ONE EVENING</b><i>◆</i><b>START TONIGHT</b><i>◆</i><b>INSTANT DOWNLOAD</b><i>◆</i><b>30-DAY GUARANTEE</b><i>◆</i><b>NO HUSTLE</b><i>◆</i><b>NO NOISE</b><i>◆</i></span></div></div>
   <div class="hero-in">
     <p class="who">THE WARD GENERATIONS EDITION</p>
-    <h1 class="hero-white">Now make what you earned last.</h1>
-    <p class="hero-accent">Protect what you earn. Leave your family a path for generations.</p>
+    <h1 class="hero-white">Now Make What You Earned Last.</h1>
+    <p class="hero-accent">Protect What You Earn. Leave Your Family A Path For Generations.</p>
     <p class="hero-obj">Without earning more, without the hustle, even if nobody taught you the rules.</p>
     <!-- PREVIEW ONLY: Replace [rating] and [number] with verified real data before publishing. Do NOT publish with placeholders. -->
     <div class="proof-wrap">
@@ -366,6 +369,27 @@ dialog .sel{margin:8px 0;font-weight:600;color:var(--gold-light)}
 </dialog>
 
 <script>
+/* partículas douradas caindo em toda a página verde (sempre atrás do conteúdo) */
+(()=>{
+const c=document.getElementById('page-fx'),x=c.getContext('2d');
+let w=0,h=0,fall=[],t=0,last=performance.now();
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const flake=y=>{const d=Math.random();return{x:rnd(0,w),y,r:.7+d*1.8,v:12+d*26,a:.26+d*.55,f:rnd(0,6.3)}};
+const size=()=>{const nw=innerWidth,nh=innerHeight;if(nw===w&&nh===h)return;w=nw;h=nh;const r=Math.min(devicePixelRatio||1,1.5);c.width=w*r;c.height=h*r;x.setTransform(r,0,0,r,0,0);fall=Array.from({length:Math.min(130,Math.max(55,Math.round(w*h/5200)))},()=>flake(rnd(0,h)))};
+const loop=now=>{
+  const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt;
+  x.clearRect(0,0,w,h);
+  for(const p of fall){
+    p.y+=p.v*dt;p.x+=Math.sin(t*.9+p.f)*6*dt;
+    if(p.y>h+4)Object.assign(p,flake(-4));
+    x.globalAlpha=p.a;x.fillStyle='#FFD98A';
+    x.beginPath();x.arc(p.x,p.y,p.r,0,6.3);x.fill();
+  }
+  requestAnimationFrame(loop);
+};
+addEventListener('resize',size);size();requestAnimationFrame(loop);
+})();
+
 /* dois fogos (esquerda e direita) e depois partículas caindo; canvas sempre atrás do conteúdo */
 (()=>{
 const hero=document.querySelector('.hero'),c=document.getElementById('fx'),x=c.getContext('2d');
